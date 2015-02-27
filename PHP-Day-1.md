@@ -54,7 +54,7 @@ You should now see your “Hello World” message.
 ###1.3.1
 Rename your index.html file to index.php. Refresh your browser. It's no longer an HTML file, it's a PHP file. The PHP script is simply outputting static HTML. Let's do something dynamic. Change your file so it looks like this:
 
-```html
+```php
 <html>
   <head></head>
   <body>
