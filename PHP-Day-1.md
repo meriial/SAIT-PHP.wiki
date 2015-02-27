@@ -59,7 +59,7 @@ Rename your index.html file to index.php. Refresh your browser. It's no longer a
   <head></head>
   <body>
     <h1>Hello World!</h1>
-    <p>Today is <?php echo date('l') ?></p>
+    <p>Today is <?php echo date('Y-m-d') ?></p>
   </body>
 </html>
 ```
