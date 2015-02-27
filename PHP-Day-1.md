@@ -2,7 +2,7 @@
 
 #1.0	Setup XAMPP
 
-##1.0.1	Download and install XAMPP server for your OS, if you don’t already have it
+##1.0.1##	Download and install XAMPP server for your OS, if you don’t already have it
 
 https://www.apachefriends.org/index.html
 
