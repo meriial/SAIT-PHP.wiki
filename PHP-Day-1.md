@@ -4,7 +4,7 @@
 
 1.0.1	Download and install XAMPP server for your OS, if you don’t already have it
 
-[https://www.apachefriends.org/index.html]
+https://www.apachefriends.org/index.html
 
 1.0.2	In your file system, find the ‘web root’. This is where you will put all your files and folders so that you can view them through a browser. It will be called ‘htdocs’.
 
