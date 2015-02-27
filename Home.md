@@ -1,4 +1,4 @@
-[PHP Day 1]
+[[PHP Day 1]]
 
 1.0	Setup XAMPP
 
