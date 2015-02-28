@@ -27,8 +27,9 @@ GET variables are passed from the browser to your app through the URL. Consider 
 
 In this example, your app would receive a "name" variable with a value of "Bob". How would we access it? PHP provides a special variable called $_GET that contains an associative array with all of these GET variables. Let's try it.
 
-1. Create a new file
-2. Enter the following code
+1) Create a new file
+
+2) Enter the following code
 
 ```html
 <html>
@@ -38,5 +39,10 @@ In this example, your app would receive a "name" variable with a value of "Bob".
 </html>
 ```
 
-3. Save the file as 'day1.php'.
-4. Browse to this URL in your browser: http://localhost/SAIT/day1.php?name=YourName
+3) Save the file as 'day1.php'.
+
+4) Browse to this URL in your browser: <http://localhost/SAIT/day1.php?name=YourName>
+
+Play around with creating different messages and giving your get variables different names. Try using more than one GET variable. The URL would look something like this:
+    http://localhost/SAIT/day1.php?name=YourName&colour=Blue&music=Jazz
+Make up your own variables and output messages that make use these variables.
