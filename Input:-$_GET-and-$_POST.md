@@ -43,6 +43,8 @@ In this example, your app would receive a "name" variable with a value of "Bob".
 
 4) Browse to this URL in your browser: <http://localhost/SAIT/day1.php?name=YourName>
 
-Play around with creating different messages and giving your get variables different names. Try using more than one GET variable. The URL would look something like this:
+Play around with creating different messages and giving your GET variables different names. Try using more than one GET variable. The URL would look something like this:
+
     http://localhost/SAIT/day1.php?name=YourName&colour=Blue&music=Jazz
-Make up your own variables and output messages that make use these variables.
+
+Make up your own variables and output an interesting message that uses them.
