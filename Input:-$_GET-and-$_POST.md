@@ -23,7 +23,7 @@ In a web application, the input is going to come from the browser request. The b
 # GET variables
 GET variables are passed from the browser to your app through the URL. Consider the following URL:
 
-    http://localhost/SAIT?name=Bob
+    http://localhost/SAIT/day1.php?name=Bob
 
 In this example, your app would receive a "name" variable with a value of "Bob". How would we access it? PHP provides a special variable called $_GET that contains an associative array with all of these GET variables. Let's try it.
 
@@ -37,3 +37,6 @@ In this example, your app would receive a "name" variable with a value of "Bob".
   </body>
 </html>
 ```
+
+3. Save the file as 'day1.php'.
+4. Browse to this URL in your browser: http://localhost/SAIT/day1.php?name=YourName
