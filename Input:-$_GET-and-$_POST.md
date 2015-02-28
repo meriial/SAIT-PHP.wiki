@@ -1,5 +1,39 @@
 Every app consists of 3 things:
 
-1.Input
-1.Processing
-1.Output
+1. Input
+1. Processing
+1. Output
+
+In this sense, every app can be thought of as a function. In PHP it might look like this:
+
+```php
+function myApp($input){
+
+  // application logic goes here
+
+  return $resultOfProcessing;
+}
+
+$output = myApp($input);
+echo $output;
+```
+
+In a web application, the input is going to come from the browser request. The browser can send your application data in two ways: as GET variables and POST variables.
+
+# GET variables
+GET variables are passed from the browser to your app through the URL. Consider the following URL:
+
+    http://localhost/SAIT?name=Bob
+
+In this example, your app would receive a "name" variable with a value of "Bob". How would we access it? PHP provides a special variable called $_GET that contains an associative array with all of these GET variables. Let's try it.
+
+1. Create a new file
+2. Enter the following code
+
+```html
+<html>
+  <body>
+    <h1>Hello <?php echo $_GET['name'] ?>!</h1>
+  </body>
+</html>
+```
