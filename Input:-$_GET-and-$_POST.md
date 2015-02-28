@@ -13,7 +13,11 @@ function myApp($input){
 
   return $resultOfProcessing;
 }
+```
 
+Then, we can call our app and pass it some input:
+
+```php
 $output = myApp($input);
 echo $output;
 ```
