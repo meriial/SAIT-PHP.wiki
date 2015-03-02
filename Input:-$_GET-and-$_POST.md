@@ -24,12 +24,33 @@ echo $output;
 
 In a web application, the input is going to come from the browser request. The browser can send your application data in two ways: as GET variables and POST variables.
 
-# GET variables
-GET variables are passed from the browser to your app through the URL. Consider the following URL:
+# Query Strings and GET variables
+GET variables are passed from the browser to your app through the URL. If this is the first time you have run into the term 'URL' you can find out more [[About URLs]].
+
+Consider the following URL:
 
     http://localhost/SAIT/day1.php?name=Bob
 
-In this example, your app would receive a "name" variable with a value of "Bob". How would we access it? PHP provides a special variable called $_GET that contains an associative array with all of these GET variables. Let's try it.
+Notice the `?` in the middle. This divides the URL into two parts. The part that comes before the `?` is the resource, the part that comes after is called the 'query string'.
+
+In this case, the query string is `name=Bob`. This is called a 'key-value pair'. 'name' is the key, and 'Bob' is the value. A query string can consist of several key-value pairs, separated by ampersands ('&'). Consider the following URL:
+
+    http://localhost/SAIT/day1.php?name=Bob&colour=Red
+
+In this case, there are two key-value pairs in the query string: `name=Bob` and `colour=Red`. You can have as many key-value pairs as you want. (Actually, there _is_ a limit of around 8000 characters in a query string, but we won't worry about it. In practice you will never reach it.)
+
+So now we know how to encode our input into a query string, how do we use it in our PHP script?
+
+PHP provides a special variable called $_GET that contains an associative array with all of the key-value pairs in the query string. We call these GET variables. The above URL would create the following $_GET array in our PHP script:
+
+```php
+$_GET = array(
+  'name' => 'Bob',
+  'colour' => 'Red'
+);
+```
+
+Look again at the URL. Notice how the query string is 'translated' into the associative array. We can use this in our scripts:
 
 1) Create a new file
 
@@ -39,16 +60,15 @@ In this example, your app would receive a "name" variable with a value of "Bob".
 <html>
   <body>
     <h1>Hello <?php echo $_GET['name'] ?>!</h1>
+    <p>Your favourite colour is <?php echo $_GET['colour'].</p>
   </body>
 </html>
 ```
 
 3) Save the file as 'day1.php'.
 
-4) Browse to this URL in your browser: <http://localhost/SAIT/day1.php?name=YourName>
+4) Browse to this URL in your browser: <http://localhost/SAIT/day1.php?name=YourName&colour=Blue>
 
-Play around with creating different messages and giving your GET variables different names. Try using more than one GET variable. The URL would look something like this:
-
-    http://localhost/SAIT/day1.php?name=YourName&colour=Blue&music=Jazz
-
-Make up your own variables and output an interesting message that uses them.
+## Exercise
+Add a third key-value pair to the URL query string. 
+In your day1.php script, make use of this third variable by retrieving it from the $_GET array.
