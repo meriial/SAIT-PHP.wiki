@@ -31,7 +31,10 @@ Consider the following URL:
 
     http://localhost/SAIT/day1.php?name=Bob
 
-Notice the `?` in the middle. This divides the URL into two parts. The part that comes before the `?` is the resource, the part that comes after is called the 'query string'.
+Notice the `?` in the middle. This divides the URL into two parts. 
+
+1. The part that comes before the `?` is the resource. In this case the resource is our script.
+1. The part that comes after is called the 'query string'.
 
 In this case, the query string is `name=Bob`. This is called a 'key-value pair'. 'name' is the key, and 'Bob' is the value. A query string can consist of several key-value pairs, separated by ampersands ('&'). Consider the following URL:
 
