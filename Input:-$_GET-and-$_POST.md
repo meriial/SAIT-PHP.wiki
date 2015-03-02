@@ -117,3 +117,5 @@ Add the following to the end of your script:
   }
 ?>
 ```
+
+Now enter a name in the form and click 'Submit'. You should see a friendly welcome message!
