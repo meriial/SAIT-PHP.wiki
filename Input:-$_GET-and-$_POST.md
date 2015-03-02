@@ -88,3 +88,32 @@ In your day1.php script, make use of this third variable by retrieving it from t
 ---
 
 > $_GET is an example of a 'superglobal' variable. You can read more on the page about [[Superglobal Variables]]
+
+# Forms and POST variables
+
+The second way to get data into your PHP script is through POST variables.
+
+Instead of adding a query string to the URL, we add a form to our page. Create a new file and name it 'post.php'. Add the following.
+
+```html
+<form>
+  <label for="name">Enter your name</label>
+  <input type="text" name="name" />
+  <input type="submit" value="Submit" />
+</form>
+```
+
+Now go to <http://localhost/SAIT/post.php>.
+
+You should see your form. If you click submit, nothing happens. You see your form again. We need to add some form _processing_.
+
+Instead of using the `$_GET` array, we are going to use the `$_POST` array. It will contain all of the field data from our form.
+
+Add the following to the end of your script:
+```php
+<?php 
+  if( isset($_POST['name']) ) {
+    echo "<h1>Hello ".$_POST['name']."!</h1>";
+  }
+?>
+```
