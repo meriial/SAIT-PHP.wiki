@@ -1,4 +1,4 @@
-[[PHP Day 1]]
+[[Development Environment Setup]]
 
 [[ What is a web server? ]]
 [[ The HTTP request lifecycle ]]
