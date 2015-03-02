@@ -50,7 +50,11 @@ $_GET = array(
 );
 ```
 
-Look again at the URL. Notice how the query string is 'translated' into the associative array. We can use this in our scripts:
+Look again at the URL. 
+
+    http://localhost/SAIT/day1.php?name=Bob&colour=Red
+
+Notice how the query string is 'translated' into the associative array. We can use $_GET in our scripts:
 
 1) Create a new file
 
@@ -70,5 +74,8 @@ Look again at the URL. Notice how the query string is 'translated' into the asso
 4) Browse to this URL in your browser: <http://localhost/SAIT/day1.php?name=YourName&colour=Blue>
 
 ## Exercise
-Add a third key-value pair to the URL query string. 
+Add a third key-value pair to the URL query string.
+
 In your day1.php script, make use of this third variable by retrieving it from the $_GET array.
+
+> $_GET is an example of a 'superglobal' variable. You can read more on the page about [[Superglobal Variables]]
