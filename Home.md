@@ -1,4 +1,15 @@
 [[PHP Day 1]]
 
-  [[ Input: $_GET and $_POST ]]
- 
+[[ What is a web server? ]]
+[[ The HTTP request lifecycle ]]
+
+[[ Input: $_GET and $_POST ]]
+
+[[ Modularizing Code With Includes and Requires ]]
+
+[[ Processing Input With Regexes ]]
+
+[[ Preserving State: Cookies and Sessions ]]
+
+[[ Preserving State: Databases ]]
+
