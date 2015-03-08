@@ -1,0 +1,1 @@
+When browsing the internet, your browser generates a series of HTTP Requests that get sent to web servers, generating HTTP Responses that get sent back to your browser and rendered on screen.
