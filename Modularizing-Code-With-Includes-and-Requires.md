@@ -16,3 +16,5 @@ Divide your app into the following files:
 Create an app that re-uses header and footer view files. The main content of the page should change depending on the 'page' query variable.
 
 Create an app that uses output buffering to collect and then assemble the header, footer and main content areas.
+
+* write a function that takes a file name (without extension) and an array of variables, and returns the contents of that file with the variables included.
