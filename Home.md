@@ -14,6 +14,8 @@
 
 [[ Processing Input With Regexes ]]
 
+[[ File I/O ]]
+
 [[ Preserving State: Cookies and Sessions ]]
 
 [[ Preserving State: Databases ]]
