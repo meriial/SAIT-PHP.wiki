@@ -1,8 +1,12 @@
-Problem: As our PHP scripts grow in size and complexity, they become harder to read and maintain.
+## Problem: 
 
-Solution: We can break our script into separate files and then load these files as needed.
+As our PHP scripts grow in size and complexity, they become harder to read and maintain.
 
-Exercise:
+## Solution: 
+
+We can break our script into separate files and then load these files as needed.
+
+## Exercise:
 
 Divide your app into the following files:
 
