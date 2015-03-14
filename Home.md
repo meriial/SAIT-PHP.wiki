@@ -25,6 +25,8 @@
 
 [[ Loading Javascript onto a page ]]
 
+[[ Javascript Objects ]]
+
 [[ Javascript Events ]]
 
 [[ Javascript Timers ]]
