@@ -12,6 +12,8 @@
 
 [[ Debugging PHP ]]
 
+[[ Code Style ]]
+
 [[ Modularizing Code With Includes and Requires ]]
 
 [[ Processing Input With Regexes ]]
