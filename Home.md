@@ -25,6 +25,8 @@
 
 [[ Loading Javascript onto a page ]]
 
+[[ Debugging Javascript ]]
+
 [[ Javascript Objects ]]
 
 [[ Javascript Events ]]
@@ -40,3 +42,5 @@
 [[ jQuery: AJAX ]]
 
 [[ jQuery: Plugins ]]
+
+[[ Browser Compatibility ]]
