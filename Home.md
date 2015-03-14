@@ -10,6 +10,8 @@
 
 [[ Input: $_GET and $_POST ]]
 
+[[ Debugging PHP ]]
+
 [[ Modularizing Code With Includes and Requires ]]
 
 [[ Processing Input With Regexes ]]
