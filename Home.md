@@ -27,7 +27,7 @@
 
 [[ Javascript Events ]]
 
-[[ Javascript Callbacks ]]
+[[ Javascript Timers ]]
 
 [[ jQuery: Selecting ]]
 
