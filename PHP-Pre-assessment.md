@@ -2,6 +2,10 @@ All of the following assessment tasks should be done in a PHP script running in 
 
 Unless otherwise specified, you should print out (either `echo` or `var_dump`) the result of each task.
 
+If you cannot complete a task, please contact Cameron and he will help direct your learning.
+
+Remember, this is a **pre**-assessment. It is used to help determine where your skills currently reside and as a guide for classroom time. The [[Final Assessment]] is similar, but different.
+
 ### PHP Basics
 
 - Place a PHP tag in HTML and print out "Hello World"
