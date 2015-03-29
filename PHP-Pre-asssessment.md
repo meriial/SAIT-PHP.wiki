@@ -1,4 +1,4 @@
-All of the following assessment tasks should be done in a PHP script running in XAMPP. To remind yourself how to set up XAMPP, go [[here|Development Environment Setup]].
+All of the following assessment tasks should be done in a PHP script running in XAMPP. To remind yourself how to set up XAMPP, go [[here|Development Environment Setup]]. Make sure XAMPP is up and running.
 
 Unless otherwise specified, you should print out (either `echo` or `var_dump`) the result of each task.
 
