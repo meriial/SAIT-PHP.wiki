@@ -65,15 +65,15 @@ The following skillsets are not required to complete the course, but provide a n
 
 - install Drupal
 - create a custom Drupal theme and override the CSS
-- [[ more Drupal ]]
+- [[more Drupal]]
 
 - install Laravel
 - replace Laravel's default home page with your own
-- [[ more Laravel ]]
+- [[more Laravel]]
 
 - install WordPress
 - replace the default home page with your own
-- [[ more WordPress ]]
+- [[more WordPress]]
 
 ### The Command Line
 
