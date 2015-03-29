@@ -1,6 +1,6 @@
 # PHP
 
-[[ Codecademy Review ]]
+[[ Variables, Arrays, Functions, Objects ]]
 
 [[Development Environment Setup]]
 
