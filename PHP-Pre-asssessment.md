@@ -34,5 +34,24 @@ Unless otherwise specified, you should print out (either `echo` or `var_dump`) t
 - create a file and write some text to it
 - with an existing file, overwrite its contents
 - with an existing file, append new content to the end
-- use a simple regex to test if a string is an email
+- use a simple regex to test if a string is an email ( [text]@[text].[tld] )
+- use a regex to replace occurences of a pattern with something else
+
+### Processing Forms
+
+- write a script that displays a form, and when you submit it, outputs the form values
+
+### Preserving State with Cookies and Sessions
+
+- write a script that assigns a value to a cookie. Write a different script that display that value.
+- write a script that assigns a value to a session variable. Write different script that display that value.
+
+### MySQL Databases
+
+- create a database with a few tables, each with a few columns
+- insert, update, retrieve and delete data from this database
+
+### Database Programming with PHP
+
+- write a PHP script that reads, writes, updates and deletes data in a database
 
