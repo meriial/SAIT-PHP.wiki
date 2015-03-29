@@ -55,3 +55,27 @@ Unless otherwise specified, you should print out (either `echo` or `var_dump`) t
 
 - write a PHP script that reads, writes, updates and deletes data in a database
 
+---
+
+## Course Extension
+
+The following skillsets are not required to complete the course, but provide a natural extension for your learning.
+
+### Frameworks
+
+- install Drupal
+- create a custom Drupal theme and override the CSS
+- [[ more Drupal ]]
+
+- install Laravel
+- replace Laravel's default home page with your own
+- [[ more Laravel ]]
+
+- install WordPress
+- replace the default home page with your own
+- [[ more WordPress ]]
+
+### The Command Line
+
+- run a PHP script from the command line
+- install composer
