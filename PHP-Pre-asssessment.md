@@ -1,0 +1,38 @@
+All of the following assessment tasks should be done in a PHP script running in XAMPP.
+
+Unless otherwise specified, you should print out (either `echo` or `var_dump`) the result of each task.
+
+### PHP Basics
+
+- Place a PHP tag in HTML and print out "Hello World"
+- Assign a value to a variable, and then print out that variable
+- Concatenate (join) two strings
+- Concatenate two variables
+- Add, subtract, multiply and divide a series of variables
+- Using an `if` statement, print out something different, based on the value of some variable
+
+### PHP Arrays
+
+- Make an array, print out its values with a for loop
+- Make an array, print out its values with a foreach loop
+- Make an array, print out its values with a while loop
+- Make an associative array, print out its keys and values with a foreach loop
+- Make an array, print out its values in the form "[value1], [value2], [value3]"
+- Make an array, as a separate statement, append another element to it
+- Make an array, sort it
+- Make an array, sort it with a custom sorting function
+
+### PHP Modularization
+
+- Write a function that prints out 'Hello World'
+- Write a function that takes a variable as a parameter, modifies it and returns the modified parameter. Print out the return value (*outside* the function)
+- Include three separate PHP files, containing static HTML, in your main script
+- Using output buffers, capture the output of an included file and the print out what you captured
+
+### Regular Expressions and File I/O
+
+- create a file and write some text to it
+- with an existing file, overwrite its contents
+- with an existing file, append new content to the end
+- use a simple regex to test if a string is an email
+
