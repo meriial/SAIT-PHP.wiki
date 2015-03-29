@@ -1,6 +1,6 @@
 # PHP
 
-[[ PHP Pre-asssessment ]]
+[[ PHP Pre-assessment ]]
 
 [[ Variables, Arrays, Functions, Objects ]]
 
