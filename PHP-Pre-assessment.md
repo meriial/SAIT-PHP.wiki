@@ -63,14 +63,17 @@ The following skillsets are not required to complete the course, but provide a n
 
 ### Frameworks
 
+#### Drupal
 - install Drupal
 - create a custom Drupal theme and override the CSS
 - [[more Drupal]]
 
+#### Laravel
 - install Laravel
 - replace Laravel's default home page with your own
 - [[more Laravel]]
 
+#### WordPress
 - install WordPress
 - replace the default home page with your own
 - [[more WordPress]]
