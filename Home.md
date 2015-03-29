@@ -18,6 +18,8 @@
 
 [[ Code Style ]]
 
+[[ Code As Craft ]]
+
 [[ Modularizing Code With Includes and Requires ]]
 
 [[ Processing Input With Regexes ]]
