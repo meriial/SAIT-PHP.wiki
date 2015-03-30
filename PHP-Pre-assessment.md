@@ -26,10 +26,17 @@ Remember, this is a **pre**-assessment. It is used to help determine where your 
 - Make an array, sort it
 - Make an array, sort it with a custom sorting function
 
-### PHP Modularization
-
+### Functions and Objects
 - Write a function that prints out 'Hello World'
 - Write a function that takes a variable as a parameter, modifies it and returns the modified parameter. Print out the return value (*outside* the function)
+- Write a class with a 'shout()' method that outputs "Hello World!"
+
+### Processing Forms
+
+- write a script that displays a form, and when you submit it, outputs the form values
+
+### PHP Modularization
+
 - Include three separate PHP files, containing static HTML, in your main script
 - Using output buffers, capture the output of an included file and the print out what you captured
 
@@ -40,10 +47,6 @@ Remember, this is a **pre**-assessment. It is used to help determine where your 
 - with an existing file, append new content to the end
 - use a simple regex to test if a string is an email ( [text]@[text].[tld] )
 - use a regex to replace occurences of a pattern with something else
-
-### Processing Forms
-
-- write a script that displays a form, and when you submit it, outputs the form values
 
 ### Preserving State with Cookies and Sessions
 
