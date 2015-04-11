@@ -2,7 +2,7 @@ All of the following assessment tasks should be done in a PHP script running in 
 
 Unless otherwise specified, you should print out (either `echo` or `var_dump`) the result of each task.
 
-When you complete a task, or if you cannot complete a task, please contact the instructor.
+When you complete a section, or if you cannot complete a task, please contact the instructor.
 
 Remember, this is a **pre**-assessment. It is used to help determine where your skills currently reside and as a guide for classroom time. This is not the [[Final Assessment]].
 
