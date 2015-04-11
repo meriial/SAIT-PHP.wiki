@@ -1,6 +1,6 @@
 # PHP
 
-[[ PHP Pre-assessment ]]
+[[ PHP Pre-assessment and Course Outline ]]
 
 [[ Variables, Arrays, Functions, Objects ]]
 
