@@ -15,7 +15,7 @@ Remember, this is a **pre**-assessment. It is used to help determine where your 
 - Add, subtract, multiply and divide a series of variables
 - Using an `if` statement, print out something different, based on the value of some variable
 
-If you cannot complete this section, your first step will be to review the [Codecademy tutorial](http://www.codecademy.com/en/tracks/php)
+> If you cannot complete this section, your first step will be to review the [Codecademy Tutorial](http://www.codecademy.com/en/tracks/php)
 
 ### PHP Arrays
 
@@ -27,6 +27,8 @@ If you cannot complete this section, your first step will be to review the [Code
 - Make an array, as a separate statement, append another element to it
 - Make an array, sort it
 
+> If you cannot complete this section, your next step will be to review the Codecademy Tutorial, starting with the [section on arrays](www.codecademy.com/courses/web-beginner-en-8a35h/0/1) and [associative arrays](http://www.codecademy.com/courses/web-beginner-en-QnQrd/0/1).
+
 ### Functions and Objects
 - Write a function that prints out 'Hello World'
 - Write a function that takes a variable as a parameter, modifies it and returns the modified parameter. Print out the return value (*outside* the function)
@@ -34,14 +36,20 @@ If you cannot complete this section, your first step will be to review the [Code
 - Extend 'Creature' with the class 'Spider', set numLegs to 8 and call 'describe()'
 - Extend 'Creature' with the class 'Blob', set numLegs to 0 and call 'describe()'
 
+> If you cannot complete this section, your next step will be to review the Codecademy Tutorial, starting with the [section on functions and objects](http://www.codecademy.com/courses/web-beginner-en-7I7Xm/0/1)
+
 ### Processing Forms
 
 - write a script that displays a form, and when you submit it, outputs the form values
+
+> If you cannot complete this exercise, your next step will be to review the section on [[Form Processing]]
 
 ### PHP Modularization
 
 - Include three separate PHP files, containing static HTML, in your main script
 - Using output buffers, capture the output of an included file and the print out what you captured
+
+> If you cannot complete this exercise, your next step will be to review the section on [[Modularization]]
 
 ### Regular Expressions and File I/O
 
