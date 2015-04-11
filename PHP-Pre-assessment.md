@@ -15,6 +15,8 @@ Remember, this is a **pre**-assessment. It is used to help determine where your 
 - Add, subtract, multiply and divide a series of variables
 - Using an `if` statement, print out something different, based on the value of some variable
 
+If you cannot complete this section, your first step will be to review the [Codecademy tutorial](http://www.codecademy.com/en/tracks/php)
+
 ### PHP Arrays
 
 - Make an array, print out its values with a for loop
