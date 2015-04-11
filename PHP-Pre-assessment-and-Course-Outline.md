@@ -19,11 +19,9 @@ Remember, this is a **pre**-assessment. It is used to help determine where your 
 
 ### PHP Arrays
 
-- Make an array, print out its values with a for loop
 - Make an array, print out its values with a foreach loop
-- Make an array, print out its values with a while loop
 - Make an associative array, print out its keys and values with a foreach loop
-- Make an array, print out its values in the form "[value1], [value2], [value3]"
+- Make an array, print out its values in the form "[value1], [value2], [value3]" using the join() function
 - Make an array, as a separate statement, append another element to it
 - Make an array, sort it
 
