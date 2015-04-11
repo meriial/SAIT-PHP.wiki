@@ -24,12 +24,13 @@ Remember, this is a **pre**-assessment. It is used to help determine where your 
 - Make an array, print out its values in the form "[value1], [value2], [value3]"
 - Make an array, as a separate statement, append another element to it
 - Make an array, sort it
-- Make an array, sort it with a custom sorting function
 
 ### Functions and Objects
 - Write a function that prints out 'Hello World'
 - Write a function that takes a variable as a parameter, modifies it and returns the modified parameter. Print out the return value (*outside* the function)
-- Write a class with a 'shout()' method that outputs "Hello World!"
+- Create a class 'Creature' with a 'numLegs' property and a 'describe()' method that outputs "I have [numLegs] legs!";
+- Extend 'Creature' with the class 'Spider', set numLegs to 8 and call 'describe()'
+- Extend 'Creature' with the class 'Blob', set numLegs to 0 and call 'describe()'
 
 ### Processing Forms
 
