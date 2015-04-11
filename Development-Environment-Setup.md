@@ -5,7 +5,7 @@ Download and install XAMPP server for your OS, if you don’t already have it
 
 https://www.apachefriends.org/index.html
 
-###1.0.1
+###1.0.2
 Make sure that XAMPP is running by using the XAMPP Manager to start the Apache and MySQL servers.
 
 ###1.0.3
