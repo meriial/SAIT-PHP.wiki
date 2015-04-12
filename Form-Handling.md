@@ -12,3 +12,7 @@
 
 * Make a simple form using the POST method
 * Write a script that will var_dump() the contents of the submitted form, if they exist
+
+## Challenge Exercises
+
+## Hand-In Assignment Component
