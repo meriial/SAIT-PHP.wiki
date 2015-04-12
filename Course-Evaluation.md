@@ -1,5 +1,3 @@
-## Course Evaluation
-
 20% - Participation, attendance, contribution to discussions
 
 80% - Final submitted assignment
