@@ -16,7 +16,7 @@
 * Add an additional validation check that prints out an error if a field is too long
 * Add several different kinds of inputs to your form, including checkboxes, radio buttons and dropdowns
 * Using arrays and foreach loops, generate groups of checkboxes, radio buttons and dropdown options
-* If the user successfully passes form validation, use header('Location: ...') to redirect them to another page
+* If the user successfully passes form validation, use [header('Location: ...')](https://www.google.ca/webhp?#q=how+to+redirect+in+php) to redirect them to another page
 
 ## Challenge Exercises
 
