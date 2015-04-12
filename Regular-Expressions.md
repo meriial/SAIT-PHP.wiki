@@ -23,6 +23,10 @@ Create a pattern that will find a match in...
 * "Hello, Bob", but not "Bob, you're great!"
 * "bert", but not "Alberta"
 
+## Challenge Exercises
+
+* find a more 'complete' email-matching regex on the internet
+
 ## Hand-In Assignment Component
 
 * use regular expressions to add the following validation to the user registration: valid email (simple pattern), only alphanumeric characters in usernames, passwords should contain a mixture of upper- and lower-case letters, as well as some non-alphanumeric characters.
