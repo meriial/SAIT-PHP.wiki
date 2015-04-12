@@ -1,3 +1,8 @@
+## Course Evaluation
+
+20% - Participation, attendance, contribution to discussions
+80% - Final submitted assignment
+
 ## Marking Rubric
 
 30 Marks Total
@@ -12,9 +17,9 @@
 
 ### Syntax Errors
 
-3 - Programs compile cleanly with no PHP errors or notics.
+3 - Programs compile cleanly with no errors or notices.
 
-2 - Programs have some PHP errors or notices but an attempt has been made to fix them.
+2 - Programs have some errors or notices but an attempt has been made to fix them.
 
 1 - Programs are a long way from compiling.
 
