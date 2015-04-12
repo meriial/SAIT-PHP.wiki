@@ -12,9 +12,9 @@
 
 ### Syntax Errors
 
-3 - Programs compile cleanly.
+3 - Programs compile cleanly with no PHP errors or notics.
 
-2 - Programs have some compile errors but an attempt has been made to fix them.
+2 - Programs have some PHP errors or notices but an attempt has been made to fix them.
 
 1 - Programs are a long way from compiling.
 
@@ -38,7 +38,9 @@
 
 3 - All functions, variables and classes are clearly and meaningfully named
 
-2 - Some 
+2 - Some functions, variables and classes do not have clear, meaningful names
+
+1 - Most functions, variables and classes do not have clear, meaningful names
 
 ### Design
 
