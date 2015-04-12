@@ -11,8 +11,23 @@
 ## Exercises
 
 * Make a simple form using the POST method
-* Write a script that will var_dump() the contents of the submitted form, if they exist
+* Write a script that will var_dump() the contents of the submitted form, *if* they exist
+* Write a script that will check if any fields were left empty, and print out an error message if they were
+* Add an additional validation check that prints out an error if a field is too long
+* Add several different kinds of inputs to your form, including checkboxes, radio buttons and dropdowns
+* Using arrays and foreach loops, generate groups of checkboxes, radio buttons and dropdown options
+* If the user successfully passes form validation, use header('Location: ...') to redirect them to another page
 
 ## Challenge Exercises
 
+* Write a validation function that 'if checkbox A is checked, then checkbox B must not be checked', and prints an error message if the check fails
+* On success, when redirecting to another page, have that page display a success message. (HINT: use a query string)
+
 ## Hand-In Assignment Component
+
+* create 2 scripts each with 1 form: registration and login
+* the registration form has inputs for username, email and password
+* the login form has inputs for email and password
+* create functions to validate the inputs of each form
+* when the user successfully registers, they are redirected to the login form
+* whet the user successfully logs in, they are redirected to a welcome page
