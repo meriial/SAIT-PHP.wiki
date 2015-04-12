@@ -4,7 +4,7 @@ Unless otherwise specified, you should print out (either `echo` or `var_dump`) t
 
 When you complete a section, or if you cannot complete a task, please contact the instructor.
 
-Remember, this is a **pre**-assessment. It is used to help determine where your skills currently reside and as a guide for classroom time. This is not the [[Final Assessment]].
+Remember, this is a **pre**-assessment and course outline. It is used to help determine where your skills currently reside and as a guide for classroom time.
 
 ### PHP Basics
 
