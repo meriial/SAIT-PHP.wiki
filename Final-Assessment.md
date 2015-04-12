@@ -4,9 +4,9 @@
 
 80% - Final submitted assignment
 
-## Marking Rubric
+## Final Submitted Assignment Marking Rubric
 
-30 Marks Total
+30 Marks Total x 8/3 = 80%
 
 ### Code Readability
 
