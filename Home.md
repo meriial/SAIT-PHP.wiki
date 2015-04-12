@@ -1,20 +1,12 @@
 # PHP
 
+[[ Course Evaluation ]]
+
 [[ PHP Pre-assessment and Course Outline ]]
 
 [[Development Environment Setup]]
 
-[[Your First Website]]
-
-[[ The HTTP request lifecycle ]]
-
-[[ Input: $_GET and $_POST ]]
-
 [[ Debugging PHP ]]
-
-[[ Code Style ]]
-
-[[ Code As Craft ]]
 
 # Javascript
 
