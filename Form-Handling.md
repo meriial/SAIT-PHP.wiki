@@ -4,6 +4,10 @@
 
 [Form Handling 2](https://www.youtube.com/watch?v=iXAQyZ7-5N0&index=2&list=PLLghWFxje880gFsFw0kwma2dckHqP1-6z)
 
+## Notes
+
+* $_GET and $_POST are _associative_ arrays.
+
 ## Exercises
 
 * Make a simple form using the POST method
