@@ -9,20 +9,27 @@
 ### Attendance
 
 3 - Always in class
+
 2 - Mostly in class, notifies instructor beforehand of absence
+
 1 - Frequently (= more than once) late or absent
 
 ### Active Learning
 
 4 - Frequently assists classmates when they are stuck
+
 3 - Regularly asks questions when stuck
+
 2 - Rarely asks questions when stuck
+
 1 - Never asks questions when stuck
 
 ### Group Participation
 
 3 - Actively participates in classroom discussions
+
 2 - Passively participates in classroom discussions
+
 1 - Does not participate in classroom discussions
 
 ## Final Submitted Assignment Marking Rubric
