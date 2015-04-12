@@ -6,7 +6,7 @@
 
 ## Notes
 
-* $_GET and $_POST are _associative_ arrays.
+* $_GET and $_POST are *associative* arrays.
 
 ## Exercises
 
