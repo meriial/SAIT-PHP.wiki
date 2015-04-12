@@ -62,11 +62,11 @@
 
 ### Meeting Requirements
 
-3 - Does everything the assignment requested.
+6 - Does everything the assignment requested.
 
-2 - Does most of what the assignment requested.
+4 - Does most of what the assignment requested.
 
-1 - Only partially completed.
+2 - Only partially completed.
 
 ### Naming Standard
 
@@ -84,17 +84,9 @@
 
 1 - Programs poorly organized, look like they were written without much planning.
 
-### Internal Documentation
+### Documentation
 
-3 - Code is thoroughly documented.
-
-2 - Documentation is partially done.
-
-1 - Documentation is very sparse.
-
-### Header Documentation
-
-3 - All files contain heading documentation identifying the author, date, course module and assignment.
+3 - All files contain heading documentation identifying the author, date, course module and assignment. Functional comments are provided when appropriate.
 
 2 - Some of the required information is missing.
 
