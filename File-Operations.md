@@ -1,5 +1,11 @@
 ## Videos
 
+[Files 1](https://www.youtube.com/watch?v=BfCi5WFDCfs&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC&index=6)
+
+[Files 2](https://www.youtube.com/watch?v=7Fz8IVMxnEU&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC&index=7)
+
+[Files 3](https://www.youtube.com/watch?v=Lwf6C--ZM9E&index=8&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
 ## Exercises
 
 * Write a log function that writes timestamped messages to a log file (in the appropriate directory, of course)
