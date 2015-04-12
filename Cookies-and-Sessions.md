@@ -1,5 +1,13 @@
 ## Videos
 
+[Cookies 1](https://www.youtube.com/watch?v=iQXxe8NfbzY&index=9&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[Cookies 2](https://www.youtube.com/watch?v=XetwMKWCVBQ&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC&index=10)
+
+[Sessions 1](https://www.youtube.com/watch?v=_oUAn1fxVrk&index=11&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[Sessions 2](https://www.youtube.com/watch?v=9fHxo6md7w8&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC&index=12)
+
 ## Exercises
 
 * write a script that sets a cookie, output the $_COOKIE associative array to verify
