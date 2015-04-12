@@ -1,11 +1,17 @@
 ## Videos
 
 [Regex 1]
+
 [Regex 2]
+
 [Regex 3]
+
 [Regex 4]
+
 [Regex 5]
+
 [Regex 6]
+
 [Regex 7]
 
 ## Exercises
