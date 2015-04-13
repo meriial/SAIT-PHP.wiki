@@ -6,6 +6,10 @@
 
 [Modularization 3](https://www.youtube.com/watch?v=7wHRTdBQw-Q&index=4&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
 
+[Output Buffering 1](https://www.youtube.com/watch?v=WmqfxxaFCf4&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[Output Buffering 2](https://www.youtube.com/watch?v=ZlvjyERzINM&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
 ## Notes
 
 More documentation on output buffering at <http://php.net/manual/en/book.outcontrol.php>
