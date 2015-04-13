@@ -4,6 +4,10 @@
 
 [Form Handling 2](https://www.youtube.com/watch?v=2tDyu84fJgg&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC&index=2)
 
+[Form Validation 1](https://www.youtube.com/watch?v=ljC0qVVQJiY&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[Form Validation 2](https://www.youtube.com/watch?v=4K_ki2qWSkM&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
 ## Notes
 
 * $_GET and $_POST are *associative* arrays.
