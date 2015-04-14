@@ -39,6 +39,6 @@ Make sure that all your scripts from here on out follow the following guidelines
 * files either *do* something or *declare* (functions, classes) something, but never both.
 * related functions (e.g. database, sessions, form handling) should be grouped
 * template files should only have control logic (conditional branching, loops), but not business (processing) logic
-* code files should avoid outputting large chunks of HTML
+* code files should avoid containing large chunks of HTML
 * duplicate functionality should not exist. Refactor duplicate code using functions (or classes).
  
