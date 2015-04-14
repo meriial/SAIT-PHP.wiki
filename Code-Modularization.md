@@ -10,6 +10,10 @@
 
 [Output Buffering 2](https://www.youtube.com/watch?v=ZlvjyERzINM&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
 
+[Layouts 1](https://www.youtube.com/watch?v=TfaOZF-oVFs&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[Layouts 2](https://www.youtube.com/watch?v=pi1ggBD_8SU&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
 ## Notes
 
 More documentation on output buffering at <http://php.net/manual/en/book.outcontrol.php>
