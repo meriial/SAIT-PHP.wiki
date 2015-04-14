@@ -36,4 +36,4 @@
 * when the user successfully registers, they are redirected to the login form
 * whet the user successfully logs in, they are redirected to a welcome page
 * create a third script with 1 form with 3 inputs: a text field and 2 others of your choice
-* when this form is submitted and validated, display the results in a <table> or <ul>
+* when this form is submitted and validated, display the results in a `<table>` or `<ul>`
