@@ -21,12 +21,13 @@ More documentation on output buffering at <http://php.net/manual/en/book.outcont
 * extract all of the HTML into an appropriately named sub-folder, and then include it in your primary scripts
 * divide your HTML templates into re-usable chunks: headers, footers, sidebars, etc., including them in the proper place
 * extract all of your form validation/handling functions into an appropriately named sub-folder, and then include them in your primary scripts
-* use output buffering to capture *all* output and the `echo` it once at the end of your script
+* use output buffering to capture the output of your script and insert it into the middle of a layout template
 
 ## Challenge Exercise
 
 * create a function that takes a template file name and a boolean $capture parameter. The function includes the given file and depending on the value of $capture either outputs it or uses output buffering to capture it and return it as a string. Throw an exception if you cannot find the file.
 * add a third parameter to the previous function: $vars, containing an associative array of variables to be used in the included template file. Use the [extract](http://php.net/manual/en/function.extract.php) function to 'turn' the array into variables that can be used by the included file
+* add the ability to insert multiple 'sections' into your master layout
 
 ## Hand-In Assignment Component
 
