@@ -1,3 +1,5 @@
+[Code Style](https://www.youtube.com/watch?v=f7SpeKhugqE&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC).
+
 Code style can be quite personal, often depending on what style you learnt when first beginning.
 
 There are many opinions about what the _correct_ style should be, but when coming in to a new project, you should seek to follow the style of the project, if it has been established.
@@ -114,5 +116,3 @@ Here is an example of a real-world style guide.
 For a completely optional, additional (opiniated) talk on code style that takes an hour to watch (not in class), go here:
 
 <http://www.infoq.com/presentations/7-ineffective-coding-habits>
-
-To watch me talk about the course code style [check this out](https://www.youtube.com/watch?v=f7SpeKhugqE&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC).
