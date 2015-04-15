@@ -1,4 +1,4 @@
-[Code Style](https://www.youtube.com/watch?v=f7SpeKhugqE&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC).
+[Video on Code Style](https://www.youtube.com/watch?v=f7SpeKhugqE&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC).
 
 Code style can be quite personal, often depending on what style you learnt when first beginning.
 
