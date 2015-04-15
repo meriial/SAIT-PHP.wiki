@@ -53,9 +53,64 @@ foreach( $group as $item )
 }
 ```
 
+## White Space
+
+There should be at least one space between operators
+
+```php
+// not good
+$foo='bar';
+if($test==true)
+
+// good
+$foo = 'bar';
+if($test == true)
+```
+
+## Long Lines
+
+You should avoid overly long lines, either by extracting a function, splitting long lines into shorter lines, or both.
+
+```php
+// not good
+
+if( $test == true && $name == "Rumplestiltskin" && $anotherThing == false && $oRightINeedToCheckThisToo == true )
+{
+  doSomething();
+}
+
+// good
+if (
+  $test == true 
+  && $name == "Rumplestiltskin" 
+  && $anotherThing == false 
+  && $oRightINeedToCheckThisToo == true
+)
+{
+  doSomething();
+}
+
+// also good
+if ( whatImReallyTesting() )
+{
+  doSomething();
+}
+
+function whatImReallyTesting()
+{
+  return $test == true 
+  && $name == "Rumplestiltskin" 
+  && $anotherThing == false 
+  && $oRightINeedToCheckThisToo == true;
+}
+```
+
+## In the real world
+
+Here is an example of a real-world style guide.
 
 <http://symfony.com/doc/current/contributing/code/standards.html>
 
-For an additional (opiniated) talk on code style, go here:
+For a completely optional, additional (opiniated) talk on code style that takes an hour to watch (not in class), go here:
 
 <http://www.infoq.com/presentations/7-ineffective-coding-habits>
