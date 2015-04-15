@@ -99,9 +99,9 @@ if ( whatImReallyTesting() )
 function whatImReallyTesting()
 {
   return $test == true 
-  && $name == "Rumplestiltskin" 
-  && $anotherThing == false 
-  && $oRightINeedToCheckThisToo == true;
+    && $name == "Rumplestiltskin" 
+    && $anotherThing == false 
+    && $oRightINeedToCheckThisToo == true;
 }
 ```
 
