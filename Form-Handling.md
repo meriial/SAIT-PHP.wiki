@@ -33,6 +33,8 @@
 * the login form has inputs for email and password
 * create functions to validate the inputs of each form
 * for the login form, also validate the email and password against hard-coded values to make sure they match
+* if validation fails, the user should see a message explaining the error
+* also, the form should be re-populated with the what the user submitted (so they don't have to re-enter it)
 * when the user successfully registers, they are redirected to the login form
 * whet the user successfully 'logs in', they are redirected to your main page
 * the 'main page' will be a third script with 1 form with 3 inputs: a text field and 2 others of your choice
