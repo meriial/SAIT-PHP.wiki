@@ -8,6 +8,7 @@
 
 [Form Validation 2](https://www.youtube.com/watch?v=4K_ki2qWSkM&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
 
+[Redirects 1](https://www.youtube.com/watch?v=L3ZuGfs9gxc&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
 ## Notes
 
 * $_GET and $_POST are *associative* arrays.
