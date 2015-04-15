@@ -114,3 +114,5 @@ Here is an example of a real-world style guide.
 For a completely optional, additional (opiniated) talk on code style that takes an hour to watch (not in class), go here:
 
 <http://www.infoq.com/presentations/7-ineffective-coding-habits>
+
+To watch me talk about the course code style [check this out](https://www.youtube.com/watch?v=f7SpeKhugqE&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC).
