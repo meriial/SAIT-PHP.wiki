@@ -2,7 +2,7 @@
 
 [[ Course Evaluation ]]
 
-[[ PHP Pre-assessment and Course Outline ]]
+[[ Course Outline ]]
 
 [[Development Environment Setup]]
 
