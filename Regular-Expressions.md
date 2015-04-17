@@ -14,6 +14,10 @@
 
 [Regex 7](https://www.youtube.com/watch?v=viOXrZeQImE&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC&index=19)
 
+## Notes
+
+There are many tutorials and tools online for working with regular expressions. The one I learnt from is here: <http://www.regular-expressions.info/tutorial.html>
+
 ## Exercises
 
 Create a pattern that will find a match in...
