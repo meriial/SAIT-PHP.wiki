@@ -1,5 +1,21 @@
 ## Videos
 
+[PHPMyAdmin - Creating Databases & Tables](https://www.youtube.com/watch?v=SdChWkGTU44&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[SQL - Select](https://www.youtube.com/watch?v=lYxMF582sj4&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[SQL - Insert](https://www.youtube.com/watch?v=0DN6KNqrZF8&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[SQL - Update](https://www.youtube.com/watch?v=I1LzD2bRZus&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[SQL - Delete](https://www.youtube.com/watch?v=Eq5NhBkvNto&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[SQL - Summary](https://www.youtube.com/watch?v=t4gxPxfiJCQ&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[PHPMyAdmin - Users](https://www.youtube.com/watch?v=Tf_scOhh5Rc&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[PHPMyAdmin - Import/Export](https://www.youtube.com/watch?v=cJ5CeKwW78s&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
 ## Exercises
 
 * create a database
