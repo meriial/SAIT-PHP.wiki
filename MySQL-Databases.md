@@ -9,7 +9,7 @@
 * export your database as a .sql file
 * create another database and import your .sql file into it. Verify that this has completed successfully.
 
-## Hand-in Assignment Component
+## Hand-In Assignment Component
 
 * create a database and tables for users and your content type (appropriately named)
 * seed the database with some initial data, using phpmyadmin
