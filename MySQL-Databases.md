@@ -20,3 +20,11 @@
 * create a database and tables for users and your content type (appropriately named), including auto-incrementing id columns
 * seed the database with some initial data, using phpmyadmin
 * when submitting the final assignment, include a .sql export of your database
+
+## Further Learning
+
+SQL is a rich language that has many more capabilities than what we've looked at here. Consider researching the following on your own:
+
+* joins
+* aggregates (SUM, AVG)
+* sub-selects
