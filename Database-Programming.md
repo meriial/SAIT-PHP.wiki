@@ -1,5 +1,12 @@
 ## Videos
 
+[PHP Databases 2](https://www.youtube.com/watch?v=xwPFS5lED7I&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[PHP Databases 3](https://www.youtube.com/watch?v=7ADxKGKCUpk&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[PHP Databases 4](https://www.youtube.com/watch?v=XZ4-1wKY6Lo&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
+
+[PHP Databases 5](https://www.youtube.com/watch?v=CokigeUlXGQ&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
 
 ## Exercises
 
