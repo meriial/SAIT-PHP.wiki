@@ -1,5 +1,6 @@
 ## Videos
 
+
 ## Exercises
 
 * write a function that will retrieve the contents of a database and display them attractively in an HTML table
@@ -14,7 +15,8 @@
 ## Hand-In Assignment Component
 
 * store usernames, emails and passwords in the users table when they register (instead of files)
-* store content in your content table when it is submitted (instead of files), be sure to create a `user_id` column to link each piece of content to a user
-* display your list of content by retrieving it from the database
 * when users log in, retrieve their password from the database to verify
-* after the user logs in, store their id in the session, and use that to display only the content that belongs to that user on your main content page
+* after the user logs in, store their id in the session, and use that to display only the content that belongs to that user on your main content page. Similarly, when they create content, link it to the user id stored in the session.
+* store content in your content table when it is submitted (instead of files), be sure to create a `user_id` column to link each piece of content to a user
+* display your list of content _for the logged-in user_ by retrieving it from the database
+
