@@ -24,7 +24,7 @@
 
 ## Hand-In Assignment Component
 
-* Write a log function that writes timestamped messages to a log file
+* Write a log function that writes timestamped messages to a log file. The file should be at `application/files/log.txt`. The timestamp should look like `2016-03-02 23:30:11 Message...`
 * Write a script that displays this log in a `<table>`
 * When a user registers, write their username, email and *hashed* password to a new line in the file: users.txt
 * When a user enters domain content, write their entry to a new line in the file: [domain content].txt
