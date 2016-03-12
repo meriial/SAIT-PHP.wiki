@@ -38,5 +38,6 @@
 * also, the form should be re-populated with the what the user submitted (so they don't have to re-enter it)
 * when the user successfully registers, they are redirected to the login form
 * whet the user successfully 'logs in', they are redirected to your main page
-* the 'main page' will be a third script with 1 form with 3 inputs: a text field and 2 others of your choice
-* when this form is submitted and validated, display the input from the form in a `<table>` or `<ul>`
+* the 'main page' will be a third script with 1 form with 1 input: a text field
+* when this form is submitted and validated, display the input from the form in a `<ul>`
+* when the user then reloads the page, the form should not be submitted a second time (i.e. use a redirect).
