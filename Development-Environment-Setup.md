@@ -30,3 +30,21 @@ https://atom.io/
 
 ###1.1.2	
 Launch Atom
+
+#1.2 Setup PHPUnit
+
+###1.2.1
+Add `;C:\xampp\mysql\bin;C:\xampp\php;` to your PATH. (Windows)
+
+###1.2.2
+Clone this repository to your Documents folder.
+
+###1.2.3
+Copy example.config.php to config.php
+
+###1.2.4
+Open a terminal from SourceTree and run `vendor/phpunit/phpunit/phpunit`
+
+###1.2.5
+Start debugging!
+
