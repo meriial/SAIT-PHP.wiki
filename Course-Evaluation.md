@@ -31,14 +31,6 @@
 
 ## Individual Assignment Marking Rubric - 10 Marks total. (Weight TBD)
 
-### Code Readability - 2 Marks
-
-2 - Code is well-written, with consistent indentation, adequate white-space, and avoids long lines.
-
-1 - Code is readable but indentation, white-space, line length could all be improved.
-
-0 - Code is sloppy and hard to understand.
-
 ### Meets Requirements - 3 Marks
 
 > If you cannot get a test to pass, be sure to mark it incomplete so that the remainder of the tests pass.
@@ -50,6 +42,14 @@
 1 - More than 1/3 of the tests pass.
 
 0 - Less than 1/3 of the tests pass.
+
+### Code Readability - 2 Marks
+
+2 - Code is well-written, with consistent indentation, adequate white-space, and avoids long lines.
+
+1 - Code is readable but indentation, white-space, line length could all be improved.
+
+0 - Code is sloppy and hard to understand.
 
 ### Naming Standard - 2 Marks
 
