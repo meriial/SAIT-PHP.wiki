@@ -40,7 +40,7 @@ Add `;C:\xampp\mysql\bin;C:\xampp\php;` to your PATH. (Windows)
 Clone this repository to your Documents folder.
 
 ###1.2.3
-Copy example.config.php to config.php. Update the directories in config.php to taste.
+Copy example.config.php to config.php. Update the directories in config.php to taste. REPOSITORY_ROOT should point at the root of your repository.
 
 ###1.2.4
 Open a terminal from SourceTree and run `vendor/phpunit/phpunit/phpunit`
