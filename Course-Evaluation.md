@@ -4,33 +4,6 @@
 
 70% - Assignments
 
-## "Would I Hire You?" - 3 marks total * 10 = 30%
-
-* Make sure I have access to your journal in your personal (not team) repo. I will use that to help assess your out-of-class learning.
-
-### Would hire you at $20-25/hour as a Junior Developer. (3 marks)
-
-* demonstrates active learning in and out of class
-* good communication, friendly, engaging, positive and respectful attitude
-* punctual and accountable
-* demonstrates mastery of the material and extends learning beyond curriculum
-
-### Would hire you at $15-20/hour as a short-term intern with potential for extension/raise. (2 marks)
-
-* demonstrates active learning in and out of class
-* good communication, friendly, engaging, positive and respectful attitude
-* punctual and accountable
-* demonstrates herculean effort to master material, with evidence of progress
-
-### Would bring you on as an unpaid, short-term intern. (1 mark)
-
-* demonstrates competence with the material
-* demonstrates active learning in class, but not outside of class
-* friendly, positive and respectful attitude
-* punctual and accountable
-
-### Would not work with you. (0 marks)
-
 ## Individual Assignment Marking Rubric - 10 Marks total. (Weight TBD)
 
 ### Meets Requirements (Passes all tests) - 3 Marks
@@ -76,3 +49,30 @@
 0.5 - Some files are missing the required documentation.
 
 0 - No identifying documentation.
+
+## "Would I Hire You?" - 3 marks total * 10 = 30%
+
+* Make sure I have access to your journal in your personal (not team) repo. I will use that to help assess your out-of-class learning.
+
+### Would hire you at $20-25/hour as a Junior Developer. (3 marks)
+
+* demonstrates active learning in and out of class
+* good communication, friendly, engaging, positive and respectful attitude
+* punctual and accountable
+* demonstrates mastery of the material and extends learning beyond curriculum
+
+### Would hire you at $15-20/hour as a short-term intern with potential for extension/raise. (2 marks)
+
+* demonstrates active learning in and out of class
+* good communication, friendly, engaging, positive and respectful attitude
+* punctual and accountable
+* demonstrates herculean effort to master material, with evidence of progress
+
+### Would bring you on as an unpaid, short-term intern. (1 mark)
+
+* demonstrates competence with the material
+* demonstrates active learning in class, but not outside of class
+* friendly, positive and respectful attitude
+* punctual and accountable
+
+### Would not work with you. (0 marks)
