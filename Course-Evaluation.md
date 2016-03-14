@@ -1,3 +1,5 @@
+> Make sure your repo has the following naming convention: "WBDV-2016-PHP-FirstName-Lastname"
+
 30% - "Would I Hire You?"
 
 70% - Assignments
