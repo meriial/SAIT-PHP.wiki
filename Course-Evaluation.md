@@ -1,6 +1,6 @@
 30% - "Would I Hire You?"
 
-80% - Final submitted assignment
+70% - Assignments
 
 ## "Would I Hire You?" - 3 marks total * 10 = 30%
 
@@ -29,78 +29,48 @@
 
 ### Would not work with you. (0 marks)
 
-## Final Submitted Assignment Marking Rubric
+## Individual Assignment Marking Rubric - 10 Marks total. (Weight TBD)
 
-30 Marks Total x 8/3 = 80%
+### Code Readability - 2 Marks
 
-### Code Readability
+2 - Code is well-written, with consistent indentation, adequate white-space, and avoids long lines.
 
-3 - Code is well-written, with consistent indentation, adequate white-space, and avoids long lines.
+1 - Code is readable but indentation, white-space, line length could all be improved.
 
-2 - Code is readable but indentation, white-space, line length could all be improved.
+0 - Code is sloppy and hard to understand.
 
-1 - Code is sloppy and hard to understand.
+### Meets Requirements - 3 Marks
 
-### Syntax Errors
+> If you cannot get a test to pass, be sure to mark it incomplete so that the remainder of the tests pass.
 
-3 - Programs compile cleanly with no errors or notices.
+3 - All unit tests pass.
 
-2 - Programs have some errors or notices but an attempt has been made to fix them.
+2 - More than 2/3 of the tests pass.
 
-1 - Programs are a long way from compiling.
+1 - More than 1/3 of the tests pass.
 
-### Logic Errors
+0 - Less than 1/3 of the tests pass.
 
-3 - Programs are free of logic errors.
+### Naming Standard - 2 Marks
 
-2 - Programs have some logic bugs that could not be found, but were documented and an attempt was made to fix them.
+2 - All functions, variables and classes are clearly and meaningfully named
 
-1 - Programs have major bugs.
+1 - Some functions, variables and classes do not have clear, meaningful names
 
-### Meeting Requirements
+0 - Most functions, variables and classes do not have clear, meaningful names
 
-6 - Does everything the assignment requested.
+### Code Organization - 2 Marks
 
-4 - Does most of what the assignment requested.
+2 - Script files have names that describe their function and/or contents. They are organized into the appropriately named folders. Files with functions only have functions. HTML is in its own files (templates) as well.
 
-2 - Only partially completed.
+1 - Files and folders could be better named and organized.
 
-### Naming Standard
+0 - Files poorly organized, poorly named.
 
-3 - All functions, variables and classes are clearly and meaningfully named
+### Documentation - 1 Mark
 
-2 - Some functions, variables and classes do not have clear, meaningful names
+1 - All files contain heading documentation identifying the author, date, course module and assignment. Functional comments are provided when appropriate.
 
-1 - Most functions, variables and classes do not have clear, meaningful names
+0.5 - Some files are missing the required documentation.
 
-### Design
-
-3 - Programs are well-planned, well-organized, modular, easy to maintain or enhance.
-
-2 - Programs could be organized better, could be difficult to maintain or enhance.
-
-1 - Programs poorly organized, look like they were written without much planning.
-
-### Documentation
-
-3 - All files contain heading documentation identifying the author, date, course module and assignment. Functional comments are provided when appropriate.
-
-2 - Some of the required information is missing.
-
-1 - No identifying documentation.
-
-### File Submission
-
-3 - Files are submitted to instructor by due date.
-
-2 - Files are submitted within one week of due date.
-
-1 - Files are not submitted within one week of due date. Beyond one week of lateness, one mark will be subtracted per additional day that the file is late.
-
-### File Naming
-
-3 - Files are zipped into one file. Zip filename clearly indicates the course code, module/assignment name and student name.
-
-2 - Filename is not entirely clear on the required information.
-
-1 - Filename has none of the required information.
+0 - No identifying documentation.
