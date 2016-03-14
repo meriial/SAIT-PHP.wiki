@@ -1,36 +1,33 @@
-20% - Participation, attendance, contribution to discussions
+30% - "Would I Hire You?"
 
 80% - Final submitted assignment
 
-## Participation Rubric
+## "Would I Hire You?" - 3 marks total * 10 = 30%
 
-10 Marks Total x 2 = 20%
+* Make sure I have access to your journal in your personal (not team) repo. I will use that to help assess your out-of-class learning.
 
-### Attendance
+### Would hire you at $20-25/hour as a Junior Developer. (3 marks)
 
-3 - Always in class
+* demonstrates active learning in and out of class
+* good communication, friendly, engaging, positive and respectful attitude
+* punctual and accountable
+* demonstrates mastery of the material and extends learning beyond curriculum
 
-2 - Mostly in class, notifies instructor beforehand of absence
+### Would hire you at $15-20/hour as a short-term intern with potential for extension/raise. (2 marks)
 
-1 - Frequently (= more than once) late or absent
+* demonstrates active learning in and out of class
+* good communication, friendly, engaging, positive and respectful attitude
+* punctual and accountable
+* demonstrates herculean effort to master material, with evidence of progress
 
-### Active Learning
+### Would bring you on as an unpaid, short-term intern. (1 mark)
 
-4 - Frequently assists classmates when they are stuck
+* demonstrates competence with the material
+* demonstrates active learning in class, but not outside of class
+* friendly, positive and respectful attitude
+* punctual and accountable
 
-3 - Regularly asks questions when stuck
-
-2 - Rarely asks questions when stuck
-
-1 - Never asks questions when stuck
-
-### Group Participation
-
-3 - Actively participates in classroom discussions
-
-2 - Passively participates in classroom discussions
-
-1 - Does not participate in classroom discussions
+### Would not work with you. (0 marks)
 
 ## Final Submitted Assignment Marking Rubric
 
