@@ -31,7 +31,7 @@
 
 ## Individual Assignment Marking Rubric - 10 Marks total. (Weight TBD)
 
-### Meets Requirements - 3 Marks
+### Meets Requirements (Passes all tests) - 3 Marks
 
 > If you cannot get a test to pass, be sure to mark it incomplete so that the remainder of the tests pass.
 
