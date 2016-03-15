@@ -34,10 +34,10 @@ Launch Atom
 #1.2 Setup PHPUnit
 
 ###1.2.1
-Add `;C:\xampp\mysql\bin;C:\xampp\php;` to your PATH. (Windows)
+Clone this repository to your Documents folder.
 
 ###1.2.2
-Clone this repository to your Documents folder.
+Add `;C:\xampp\mysql\bin;C:\xampp\php;` to your PATH. (Windows)
 
 ###1.2.3
 Copy example.config.php to config.php. Update the directories in config.php to taste. REPOSITORY_ROOT should point at the root of your repository.
