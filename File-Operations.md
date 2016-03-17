@@ -16,7 +16,7 @@
 
 > files for this section should be in a `application\files` directory
 
-* Write a `log_message()` that writes timestamped messages to a log file. The file should be at `application/files/log.txt`. The timestamp should look like `2016-03-02 23:30:11 Message...`
+* Write a `log_message()` that writes timestamped messages to a log file. The file should be at `assignment/files/log.txt`. The timestamp should look like `2016-03-02 23:30:11 Message...`
 * Write a `clear_log()` function that clears the log.
 * Write a script that displays this log in a `<table>`
 * Remember to use `dirname(__FILE__)` to get an absolute file path.
