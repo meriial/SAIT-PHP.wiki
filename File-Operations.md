@@ -17,11 +17,6 @@
 * Write a script that reads and prints out the logged entries in a `<table>`. Show the time, IP address and Request URI in separate cells. Use `explode()` to un-pack each line into an array
 * Hash a string using `password_hash()` and `md5()`. Notice the differences.
 
-## Challenge Exercise
-
-* Create a [custom error handler](http://php.net/manual/en/function.set-error-handler.php) that writes PHP errors to your log file
-* Adjust your log function so that it creates a new file every day by naming the file `201X-MM-DD-log.txt`. 
-
 ## Hand-In Assignment Component
 
 > files for this section should be in a `application\files` directory
@@ -29,4 +24,5 @@
 * Write a `log_message()` that writes timestamped messages to a log file. The file should be at `application/files/log.txt`. The timestamp should look like `2016-03-02 23:30:11 Message...`
 * Write a `clear_log()` function that clears the log.
 * Write a script that displays this log in a `<table>`
+* Remember to use `dirname(__FILE__)` to get an absolute file path.
 
