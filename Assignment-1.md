@@ -12,6 +12,17 @@ assignment/forms/main.php
 
 ## Code Modularization
 
+I expect all functions to be in 
 
+```
+assignment/forms/functions
+```
+
+I expect all HTML to be in
+
+```
+assignment/forms/templates
+```
 
 ## Files
+
