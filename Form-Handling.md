@@ -40,6 +40,7 @@
 * whet the user successfully 'logs in', they are redirected to your main page
 * the 'main page' will be a third script with 1 form with 1 input: a text field with `name="item"`
 * when this form is submitted and validated, display the input from the form in a `<ul>`
+* HINT: You can use query strings and $_GET, OR also use a file to store the input and display it in the `<ul>`
 * when the user then reloads the page, the form should not be submitted a second time (i.e. use a redirect).
 
 > The assignment for this section should be in `/assignment/forms`.
