@@ -1,5 +1,9 @@
 # Assignment 1
 
+To assess this assignment, I will clone your repository and point my tests at it by configuring `REPOSITORY_ROOT` in `config.php`.
+
+A good way to test your assignment is to try it at home. In class, you could make sure that everything is committed and pushed to BitBucket, and then re-clone it and set it up from scratch.
+
 ## Forms
 
 The tests will run against 
@@ -32,3 +36,4 @@ The test will look for the following files
 assignment/files/log.php
 assignment/files/log.txt
 ```
+
