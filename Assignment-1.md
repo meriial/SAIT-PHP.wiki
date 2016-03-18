@@ -33,7 +33,8 @@ assignment/forms/templates
 The test will look for the following files
 
 ```
-assignment/files/log.php
-assignment/files/log.txt
+assignment/files/log.php  <-- outputs your table
+assignment/files/log.txt  <-- raw txt file
+assignment/files/functions.php <-- contains your functions
 ```
 
