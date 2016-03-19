@@ -4,6 +4,10 @@ To assess this assignment, I will clone your repository and point my tests at it
 
 A good way to test your assignment is to try it at home. In class, you could make sure that everything is committed and pushed to BitBucket, and then re-clone it and set it up from scratch.
 
+## Journal
+
+Write your reflections on your experience learning PHP in `journal.txt` (or journal.md if you want to try markdown), making sure that it is in the root of your repository.
+
 ## Forms
 
 The tests will run against 
