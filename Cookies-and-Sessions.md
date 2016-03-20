@@ -21,5 +21,6 @@
 ## Hand-In Assignment Components
 
 * when the user logs in, store their username in a session.
-* create a logout script that destroys the session and redirects the user to a home page or your login page
-* create a function that starts a session and checks if there is a username in it, if not, redirect them to the login page. Use this function on following pages to 'protect' them: your main content page, the logout page
+* create a logout script at `assignment2/final/logout.php` that destroys the session and redirects the user to your login page
+* only allow users that have successfully logged in to view your `main.php` page.
+* if a user is not logged in, and tries to access the `main.php`, they should be redirected to `login.php`
