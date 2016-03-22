@@ -33,7 +33,7 @@
 
 ## Hand-In Assignment Component
 
-* create a database and tables for users and your content type (appropriately named), including auto-incrementing id columns
+* create a database and tables for users and your 'items', including auto-incrementing id columns
 * seed the database with some initial data, using phpmyadmin
 * when submitting the final assignment, include a .sql export of your database
 
