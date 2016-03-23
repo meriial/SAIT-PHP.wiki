@@ -11,6 +11,12 @@ Create a new entry and
 
 Feel free to copy your assignment 1 files from `assignment/forms` to `assignment2/final`.
 
+Add the following line to the `config.php` file in the test repository.
+
+```php
+define('ASSIGNMENT_ROOT_2', REPOSITORY_ROOT.'/assignment2');
+```
+
 ## Code Style
 
 Don't forget to make sure your indentation and code style is consistent, and consistently good. You can check out the guide here: [[Code Style]]
