@@ -32,7 +32,7 @@ Feel free to copy your assignment 1 files from `assignment/forms` to `assignment
 ## Database Programming
 
 * store usernames, emails and *encrypted* passwords in the users table when they register (instead of files)
-* when users log in, retrieve their password from the database to verify
+* when users log in, retrieve their encrypted password from the database and verify using `password_verify`.
 * after the user logs in, store their id in the session, and use that to display only the content that belongs to that user on your main content page. Similarly, when they create content, link it to the user id stored in the session.
 * store content in your content table when it is submitted (instead of files), be sure to create a `user_id` column to link each piece of content to a user
 * display your list of content _for the logged-in user_ by retrieving it from the database
