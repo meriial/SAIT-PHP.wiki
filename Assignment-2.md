@@ -1,7 +1,11 @@
 ## Journal
 
+Create a new entry and
+
 * Tell me more about how you liked or didn't like PHP. Is it better than javascript? 
 * Tell me more about what direction you will take your learning next.
+
+> Make sure your journal is in `journal.txt`, and _not_ in a word (`.docx`) file. You can create a `.txt` file easily with your editor. If you want formatting and to be adventurous, try making a markdown-formatted file: `journal.md`
 
 ## Setup
 
