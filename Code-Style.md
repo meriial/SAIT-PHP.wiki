@@ -59,6 +59,12 @@ foreach( $group as $item ) {
 foreach( $group as $item ) {
     $notIndentedVar = false;
 }
+
+// not so good (inconsistent indent, sometimes 4, sometimes 2)
+foreach( $group as $item ) {
+  doSomething();
+    doSomethingElse();
+}
 ```
 
 ## White Space
