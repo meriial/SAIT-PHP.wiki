@@ -20,6 +20,7 @@ Don't forget to make sure your indentation and code style is consistent, and con
 * use regular expressions to add the following validation to the user registration: valid email (simple pattern), only alphanumeric characters in usernames, passwords should contain a mixture of upper- and lower-case letters, as well as some non-alphanumeric characters.
 * be sure to give the user the appropriate error message.
 * make sure that any user input is escaped before you output it, using the function demonstrated in class.
+* your strings functions should be found in `assignment2/final/functions/strings.php`
 
 ## Cookies and Sessions
 
@@ -43,6 +44,7 @@ password     = phpisawesome
 
 ## Database Programming
 
+* the DatabaseTest expects your database functions to be found in `assignment2/final/functions/database.php`
 * store usernames, emails and *encrypted* passwords in the users table when they register (instead of files)
 * when users log in, retrieve their encrypted password from the database and verify using `password_verify`.
 * after the user logs in, store their id in the session, and use that to display only the content that belongs to that user on your main content page. Similarly, when they create content, link it to the user id stored in the session.
