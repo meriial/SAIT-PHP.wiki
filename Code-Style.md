@@ -11,7 +11,7 @@ For this course we will be expecting you to follow the following guidelines:
 Curly braces in for loops, ifs and functions should all appear on their own line
 
 ```php
-// not good
+// good
 
 if ($test == true) {
   doSomething();
@@ -19,7 +19,7 @@ if ($test == true) {
   doSomethingElse();
 }
 
-// good
+// not good
 
 if ($test == true) 
 {
