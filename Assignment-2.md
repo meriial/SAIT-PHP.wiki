@@ -1,3 +1,8 @@
+## Journal
+
+* Tell me more about how you liked or didn't like PHP. Is it better than javascript? 
+* Tell me more about what direction you will take your learning next.
+
 ## Setup
 
 Feel free to copy your assignment 1 files from `assignment/forms` to `assignment2/final`.
@@ -17,8 +22,7 @@ Feel free to copy your assignment 1 files from `assignment/forms` to `assignment
 ## MySQL Databases
 
 * create a database and tables for users and your 'items', including auto-incrementing id columns
-* seed the database with some initial data, using phpmyadmin
-* when submitting the final assignment, include a .sql export of your database
+* when submitting the final assignment, include a .sql export of your database. It should be at `assignment2/final/export.sql`
 
 ## Database Programming
 
