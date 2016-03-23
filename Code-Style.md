@@ -8,7 +8,7 @@ For this course we will be expecting you to follow the following guidelines:
 
 ### Curly Braces 
 
-Curly braces in for loops, ifs and functions should all appear on their own line
+Opening curly braces in for loops and ifs should all appear on the same line as their loop or if statement.
 
 ```php
 // good
@@ -17,6 +17,10 @@ if ($test == true) {
   doSomething();
 } else {
   doSomethingElse();
+}
+
+foreach ($things as $thing) {
+  // do stuff
 }
 
 // not good
@@ -29,6 +33,11 @@ else
 {
   doSomethingElse();
 }
+
+foreach( $things as $thing ) 
+{
+  // do stuff
+}
 ```
 
 ## Indentation
@@ -37,20 +46,17 @@ Code inside blocks should be indented 2 or 4 spaces (one or the other, not a mix
 
 ```php
 // not good
-foreach( $group as $item )
-{
+foreach( $group as $item ) {
 $notIndentedVar = false;
 }
 
 // good
-foreach( $group as $item )
-{
+foreach( $group as $item ) {
   $notIndentedVar = false;
 }
 
 // also good
-foreach( $group as $item )
-{
+foreach( $group as $item ) {
     $notIndentedVar = false;
 }
 ```
@@ -76,8 +82,7 @@ You should avoid overly long lines, either by extracting a function, splitting l
 ```php
 // not good
 
-if( $test == true && $name == "Rumplestiltskin" && $anotherThing == false && $oRightINeedToCheckThisToo == true )
-{
+if( $test == true && $name == "Rumplestiltskin" && $anotherThing == false && $oRightINeedToCheckThisToo == true  {
   doSomething();
 }
 
@@ -87,14 +92,12 @@ if (
   && $name == "Rumplestiltskin" 
   && $anotherThing == false 
   && $oRightINeedToCheckThisToo == true
-)
-{
+) {
   doSomething();
 }
 
 // also good
-if ( whatImReallyTesting() )
-{
+if ( whatImReallyTesting() ) {
   doSomething();
 }
 
