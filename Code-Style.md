@@ -1,3 +1,5 @@
+> Note that I've updated the code style to use PSR-2. This video may contain content that disagrees with this page. The content of this page takes precedence. (Because it's much easier to edit.)
+
 [Video on Code Style](https://www.youtube.com/watch?v=f7SpeKhugqE&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC).
 
 Code style can be quite personal, often depending on what style you learnt when first beginning.
