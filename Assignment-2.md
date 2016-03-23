@@ -35,6 +35,7 @@ Don't forget to make sure your indentation and code style is consistent, and con
 * your database should have the following access credentials:
 
 ```
+host         = localhost
 databaseName = wbdv2016
 user         = wbdv
 password     = phpisawesome
