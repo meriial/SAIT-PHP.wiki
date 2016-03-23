@@ -32,6 +32,13 @@ Don't forget to make sure your indentation and code style is consistent, and con
 
 * create a database and tables for users and your 'items', including auto-incrementing id columns
 * when submitting the final assignment, include a .sql export of your database. It should be at `assignment2/final/export.sql`
+* your database should have the following access credentials:
+
+```
+databaseName = wbdv2016
+user         = wbdv
+password     = phpisawesome
+```
 
 ## Database Programming
 
