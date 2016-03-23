@@ -7,10 +7,11 @@
 
 Feel free to copy your assignment 1 files from `assignment/forms` to `assignment2/final`.
 
-## Regular Expressions
+## Strings and Regular Expressions
 
 * use regular expressions to add the following validation to the user registration: valid email (simple pattern), only alphanumeric characters in usernames, passwords should contain a mixture of upper- and lower-case letters, as well as some non-alphanumeric characters.
-* be sure to give the user the appropriate error message
+* be sure to give the user the appropriate error message.
+* make sure that any user input is escaped before you output it, using the function demonstrated in class.
 
 ## Cookies and Sessions
 
