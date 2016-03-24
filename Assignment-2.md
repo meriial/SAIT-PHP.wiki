@@ -59,8 +59,16 @@ password     = phpisawesome
 
 The tests expect 2 tables:
 ```
-table 'users' with 4 columns: 'id', 'name', 'email', and 'password'
-table 'items' with 3 columns: 'id', 'user_id', 'name'
+table 'users' with 4 columns: 
+    'id', 
+    'name', 
+    'email', and 
+    'password'
+
+table 'items' with 3 columns: 
+    'id', 
+    'user_id', 
+    'name' 
 ```
 
 ## Web Endpoint Summary
