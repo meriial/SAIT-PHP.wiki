@@ -8,7 +8,7 @@
 
 ### Meets Requirements (Passes all tests) - 3 Marks
 
-> If you cannot get a test to pass, be sure to mark it incomplete so that the remainder of the tests pass.
+> DO NOT turn off error reporting to get a test to pass. I will turn it back on, and if the tests fail, they will be considered failed. You should not turn off error reporting unless you have some other mechanism in place to capture and log errors.
 
 3 - All unit tests pass.
 
