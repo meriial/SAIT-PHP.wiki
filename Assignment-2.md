@@ -57,6 +57,12 @@ password     = phpisawesome
 * store content in your content table when it is submitted (instead of files), be sure to create a `user_id` column to link each piece of content to a user
 * display your list of content _for the logged-in user_ by retrieving it from the database
 
+The tests expect 2 tables:
+```
+table 'users' with 4 columns: 'id', 'name', 'email', and 'password'
+table 'items' with 3 columns: 'id', 'user_id', 'name'
+```
+
 ## Web Endpoint Summary
 
 ```
