@@ -57,12 +57,12 @@ password     = phpisawesome
 * store content in your content table when it is submitted (instead of files), be sure to create a `user_id` column to link each piece of content to a user
 * display your list of content _for the logged-in user_ by retrieving it from the database
 
-## Web Endpoints
+## Web Endpoint Summary
 
 ```
-assignment2/final/registration.php <- your registration page
-assignment2/final/login.php        <- your login page
-assignment2/final/main.php         <- your main page, only accessible when logged in
-assignment2/final/logout.php       <- logs you out of the application
-assignment2/final/reset.php        <- resets the database
+assignment2/final/registration.php  <- your registration page
+assignment2/final/login.php         <- your login page
+assignment2/final/main.php          <- your main page, only accessible when logged in
+assignment2/final/logout.php        <- logs you out of the application
+assignment2/final/reset.php         <- resets the database (calls resetDatabase()), used for testing
 ```
