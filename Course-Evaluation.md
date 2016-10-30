@@ -20,7 +20,7 @@
 
 ### Code Readability - 2 Marks
 
-2 - Code is well-written, with consistent indentation, adequate white-space, and avoids long lines.
+2 - Code is well-written, with consistent indentation, adequate white-space, and avoids long lines. Passes CodeSniffer.
 
 1 - Code is readable but indentation, white-space, line length could all be improved.
 
@@ -76,3 +76,11 @@
 * punctual and accountable
 
 ### Would not work with you. (0 marks)
+
+## Bonus Mark - 1 mark
+
+To receive this bonus mark, you must 
+
+* submit a finished app, in addition to your classroom assignment
+* the app should meet a real-world need (talk to me if you want ideas)
+* the app should adhere to basic design principles. (At a minimum, use Bootstrap or Foundation)
