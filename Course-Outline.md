@@ -49,7 +49,7 @@ Remember, this is a **pre**-assessment and course outline. It is used to help de
 
 > If you cannot complete this exercise, your next step will be to review the section on [[Code Modularization]]
 
-### Reading and Writing Files
+### (Deprecated) Reading and Writing Files
 
 - create a file and write some text to it
 - with an existing file, overwrite its contents
@@ -57,7 +57,7 @@ Remember, this is a **pre**-assessment and course outline. It is used to help de
 
 > If you cannot complete this exercise, your next step will be to review the section on [[File Operations]]
 
-### (Deprecated) Regular Expressions
+### Regular Expressions
 
 - use a simple regex to test if a string is an email ( [text]@[text].[tld] )
 - use a regex to replace occurrences of a pattern with something else
