@@ -16,35 +16,35 @@ Opening curly braces in for loops and ifs should all appear on the same line as 
 // good
 
 if ($test == true) {
-  doSomething();
+    doSomething();
 } else {
-  doSomethingElse();
+    doSomethingElse();
 }
 
 foreach ($things as $thing) {
-  // do stuff
+    // do stuff
 }
 
 // not good
 
 if ($test == true) 
 {
-  doSomething();
+    doSomething();
 }
 else
 {
-  doSomethingElse();
+    doSomethingElse();
 }
 
 foreach( $things as $thing ) 
 {
-  // do stuff
+    // do stuff
 }
 ```
 
 ## Indentation
 
-Code inside blocks should be indented 2 or 4 spaces (one or the other, not a mixture)
+Code inside blocks should be indented 4 spaces
 
 ```php
 // not good
@@ -53,11 +53,6 @@ $notIndentedVar = false;
 }
 
 // good
-foreach( $group as $item ) {
-  $notIndentedVar = false;
-}
-
-// also good
 foreach( $group as $item ) {
     $notIndentedVar = false;
 }
@@ -91,30 +86,30 @@ You should avoid overly long lines, either by extracting a function, splitting l
 // not good
 
 if( $test == true && $name == "Rumplestiltskin" && $anotherThing == false && $oRightINeedToCheckThisToo == true  {
-  doSomething();
+    doSomething();
 }
 
 // good
 if (
-  $test == true 
-  && $name == "Rumplestiltskin" 
-  && $anotherThing == false 
-  && $oRightINeedToCheckThisToo == true
+    $test == true 
+    && $name == "Rumplestiltskin" 
+    && $anotherThing == false 
+    && $oRightINeedToCheckThisToo == true
 ) {
-  doSomething();
+    doSomething();
 }
 
 // also good
 if ( whatImReallyTesting() ) {
-  doSomething();
+    doSomething();
 }
 
 function whatImReallyTesting()
 {
-  return $test == true 
-    && $name == "Rumplestiltskin" 
-    && $anotherThing == false 
-    && $oRightINeedToCheckThisToo == true;
+    return $test == true 
+      && $name == "Rumplestiltskin" 
+      && $anotherThing == false 
+      && $oRightINeedToCheckThisToo == true;
 }
 ```
 
