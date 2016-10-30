@@ -32,13 +32,3 @@ I expect all HTML to be in the folder
 assignment/forms/templates
 ```
 
-## Files
-
-The test will look for the following files
-
-```
-assignment/files/log.php  <-- outputs your table
-assignment/files/log.txt  <-- raw txt file
-assignment/files/functions.php <-- contains your functions
-```
-
