@@ -113,6 +113,14 @@ function whatImReallyTesting()
 }
 ```
 
+## Running PHP Code Sniffer
+
+In order to check your code style, I will be running PHP codesniffer. You can also run CodeSniffer to check the state of your code. From the root of _this_ repository, you can run
+
+```sh
+./phpcs /path/to/file-or-directory/i/want/to/sniff
+```
+
 ## In the real world
 
 Here is an example of a real-world style guide.
