@@ -83,3 +83,10 @@ Remember, this is a **pre**-assessment and course outline. It is used to help de
 - write a PHP script that reads, writes, updates and deletes data in a database
 
 > If you cannot complete this exercise, your next step will be to review the section on [[Database Programming]].
+
+### PHP Frameworks
+
+- create a Laravel app with the following components:
+  - models and migration
+  - views
+  - controllers and routes
