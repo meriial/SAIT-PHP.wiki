@@ -40,7 +40,12 @@ Clone this repository to your Documents folder.
 Add `;C:\xampp\mysql\bin;C:\xampp\php;` to your PATH. (Windows)
 
 ###1.2.3
-Copy example.config.php to config.php. Update the directories in config.php to taste. REPOSITORY_ROOT should point at the root of your repository.
+Copy example.config.php to config.php. Update the directories in config.php to taste. REPOSITORY_ROOT should point at the root of **_your_** (not my) repository. So, if you put your repository in `C:\xampp\htdocs\sait\wbdv-2016w-firstNameLastName`, it should look something like this:
+
+```php
+define('REPOSITORY_ROOT', 'C:\xampp\htdocs\sait\wbdv-2016w-firstNameLastName');
+define('HTTP_ROOT', 'http://localhost/sait/wbdv-2016w-firstNameLastName');
+```
 
 ###1.2.4
 Open a terminal from SourceTree and run `vendor/phpunit/phpunit/phpunit`
