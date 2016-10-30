@@ -57,14 +57,14 @@ Remember, this is a **pre**-assessment and course outline. It is used to help de
 
 > If you cannot complete this exercise, your next step will be to review the section on [[File Operations]]
 
-### Regular Expressions
+### (Deprecated) Regular Expressions
 
 - use a simple regex to test if a string is an email ( [text]@[text].[tld] )
 - use a regex to replace occurrences of a pattern with something else
 
 > If you cannot complete this exercise, your next step will be to review the section on [[Regular Expressions]]
 
-### Preserving State with Cookies and Sessions
+### (Deprecated) Preserving State with Cookies and Sessions
 
 - write a script that assigns a value to a cookie. Write a different script that display that value.
 - write a script that assigns a value to a session variable. Write different script that display that value.
