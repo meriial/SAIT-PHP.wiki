@@ -23,12 +23,12 @@ assignment/forms/main.php
 I expect all functions to be in the folder
 
 ```
-assignment/forms/functions
+assignment/forms/src
 ```
 
 I expect all HTML to be in the folder
 
 ```
-assignment/forms/templates
+assignment/forms/views
 ```
 
