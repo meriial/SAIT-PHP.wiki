@@ -20,7 +20,7 @@ assignment/forms/main.php
 
 ## Code Modularization
 
-I expect all functions to be in the folder
+I expect all functions and classes to be in the folder
 
 ```
 assignment/forms/src
