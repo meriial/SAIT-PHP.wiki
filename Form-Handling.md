@@ -25,7 +25,7 @@
 ## Challenge Exercises
 
 * Write a validation function that 'if checkbox A is checked, then checkbox B must not be checked', and prints an error message if the check fails
-* On success, when redirecting to another page, have that page display a success message. (HINT: use a query string)
+* On another form, when form submission is successful, on redirecting to another page, have that page display a success message that was entered as an input. (HINT: use a query string)
 
 ## Hand-In Assignment Component
 
