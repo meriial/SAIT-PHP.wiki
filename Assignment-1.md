@@ -38,3 +38,10 @@ I expect all 'controllers to be in the folder
 assignment/forms/controllers
 ```
 
+## Code Style
+
+To check that your code passes CodeSniffer, you can run
+
+```sh
+./phpcs /c/xampp/htdocs/path/to/your/repository/root
+```
