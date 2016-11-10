@@ -45,7 +45,7 @@ password     = phpisawesome
 
 ## Database Programming
 
-* the DatabaseTest expects your database functions to be found in `assignment2/final/functions/database.php`
+* the DatabaseTest expects your database functions to be found in `assignment2/src/database.php`
 * store usernames, emails and *encrypted* passwords in the users table when they register (instead of files)
 * when users log in, retrieve their encrypted password from the database and verify using `password_verify`.
 * after the user logs in, store their id in the session, and use that to display only the content that belongs to that user on your main content page. Similarly, when they create content, link it to the user id stored in the session.
