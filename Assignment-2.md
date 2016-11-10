@@ -9,7 +9,7 @@ Create a new entry and
 
 ## Setup
 
-Feel free to copy your assignment 1 files from `assignment/forms` to `assignment2/final`.
+Feel free to copy your assignment 1 files from `assignment/forms` to `assignment2`.
 
 ## Code Style
 
@@ -22,19 +22,18 @@ You should also check your code with PHP CodeSniffer
 * use regular expressions to add the following validation to the user registration: valid email (simple pattern), only alphanumeric characters in usernames, passwords should contain a mixture of upper- and lower-case letters, as well as some non-alphanumeric characters.
 * be sure to give the user the appropriate error message.
 * make sure that any user input is escaped before you output it, using the function demonstrated in class.
-* your strings functions should be found in `assignment2/final/functions/strings.php`
 
 ## Cookies and Sessions
 
 * when the user logs in, store their username in a session.
-* create a logout script at `assignment2/final/logout.php` that destroys the session and redirects the user to your login page
+* create a logout script at `assignment2/logout.php` that destroys the session and redirects the user to your login page
 * only allow users that have successfully logged in to view your `main.php` page.
 * if a user is not logged in, and tries to access the `main.php`, they should be redirected to `login.php`
 
 ## MySQL Databases
 
 * create a database and tables for users and your 'items', including auto-incrementing id columns
-* when submitting the final assignment, include a .sql export of your database. It should be at `assignment2/final/export.sql`
+* when submitting the final assignment, include a .sql export of your database. It should be at `assignment2/export.sql`
 * your database should have the following access credentials:
 
 ```
@@ -70,9 +69,9 @@ table 'items' with 3 columns:
 ## Web Endpoint Summary
 
 ```
-assignment2/final/registration.php  <- your registration page
-assignment2/final/login.php         <- your login page
-assignment2/final/main.php          <- your main page, only accessible when logged in
-assignment2/final/logout.php        <- logs you out of the application
-assignment2/final/reset.php         <- resets the database (calls resetDatabase()), used for testing
+assignment2/registration.php  <- your registration page
+assignment2/login.php         <- your login page
+assignment2/main.php          <- your main page, only accessible when logged in
+assignment2/logout.php        <- logs you out of the application
+assignment2/reset.php         <- resets the database (calls resetDatabase()), used for testing
 ```
