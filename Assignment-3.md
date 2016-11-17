@@ -10,6 +10,10 @@ You can run the tests with
 
 from the root of _this_ repository.
 
+## Journal
+
+Please add another journal entry in a .txt file in your root directory.
+
 ## Web Endpoint Summary
 
 ```
