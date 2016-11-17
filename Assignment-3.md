@@ -2,6 +2,14 @@ Assignment 3 has the same functional and style requirements and tests as assignm
 
 > I will be running the tests using `./artisan serve` so make sure that your tests run with that configuration, and not just XAMPP. This will also help you understand relative URLs.
 
+You can run the tests with
+
+```
+./behat features/assignment3
+```
+
+from the root of _this_ repository.
+
 ## Web Endpoint Summary
 
 ```
