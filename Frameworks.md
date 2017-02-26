@@ -1,4 +1,4 @@
-# PHP Frameworks
+### Concepts
 
 - routes
 - views
@@ -6,3 +6,6 @@
 - migrations
 - models
 
+### Exercises
+
+- Set up a Laravel app
