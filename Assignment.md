@@ -4,8 +4,12 @@
 When logged in...
 
 - I should be able to BREAD (browse, read, edit, add, delete) content for 2 different users
+- I should be able to view a list of all content
+- I should be able to view the list of a single user's content
+- I should be able to 'like' any piece of content (only once)
+- I should be able to see who else has 'liked' a piece of content
 
 When logged out...
 
 - I should be able to view a list of all content
-- I should be able to view the list of a single user's content
+- I should not be able to 'like' a piece of content
