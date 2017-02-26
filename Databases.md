@@ -1,3 +1,9 @@
+### Concepts
+
+- schemas
+- operations
+- relationships: one-to-many, many-to-many
+
 ### Exercises
 
 With PHPMyAdmin
