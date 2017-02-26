@@ -76,11 +76,3 @@
 * punctual and accountable
 
 ### Would not work with you. (0 marks)
-
-## Bonus Mark - 1 mark
-
-To receive this bonus mark, you must 
-
-* submit a finished app, in addition to your classroom assignment
-* the app should meet a real-world need (talk to me if you want ideas)
-* the app should adhere to basic design principles. (At a minimum, use Bootstrap or Foundation)
