@@ -60,7 +60,7 @@ Your journal is an opportunity to share your struggles and problem-solving abili
 1. If you weren't challenged, what you did to push yourself
 1. What did you do outside of class
 
-> Make sure your journal is checked into your repository. It should be named `journal.txt` and be a single file (with many entries in the root of your repository)
+> Make sure your journal is checked into your repository. It should be named `journal.txt` and be a single file (with many entries) in the root of your repository
 
 ### Would hire you at $20-25/hour as a Junior Developer. (3 marks)
 
