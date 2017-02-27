@@ -31,9 +31,7 @@ Remember, this is a **pre**-assessment and course outline. It is used to help de
 - Write a function that prints out 'Hello World'
 - Write a function that takes a variable as a parameter, modifies it and returns the modified parameter. Print out the return value (*outside* the function)
 - Create a class 'Creature' with a 'numLegs' property and a 'describe()' method that outputs "I have [numLegs] legs!";
-- Update your class to accept a value for 'numLegs' in the constructor.
-- Extend 'Creature' with the class 'Spider', set numLegs to 8 and call 'describe()'
-- Extend 'Creature' with the class 'Blob', set numLegs to 0 and call 'describe()'
+- Update your class to accept a value for 'numLegs' in the constructor. Instantiate several copies of your creature with different numbers of legs. Call 'describe()' on each instance.
 
 > If you cannot complete this section, your next step will be to review the Codecademy Tutorial, starting with the [section on functions and objects](http://www.codecademy.com/courses/web-beginner-en-7I7Xm/0/1)
 
