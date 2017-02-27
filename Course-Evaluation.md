@@ -52,7 +52,15 @@
 
 ## "Would I Hire You?" - 3 marks total * 10 = 30%
 
-* Make sure I have access to your journal in your personal (not team) repo. I will use that to help assess your out-of-class learning.
+### Journal
+
+Your journal is an opportunity to share your struggles and problem-solving abilities. Mainly, I want you to share
+
+1. What challenges you had, and how you overcame them
+1. If you weren't challenged, what you did to push yourself
+1. What did you do outside of class
+
+> Make sure your journal is checked into your repository. It should be named `journal.txt` and be a single file (with many entries in the root of your repository)
 
 ### Would hire you at $20-25/hour as a Junior Developer. (3 marks)
 
