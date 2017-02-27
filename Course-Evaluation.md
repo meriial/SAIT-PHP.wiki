@@ -1,4 +1,4 @@
-> Make sure your repo has the following naming convention: "WBDV-2016-PHP-FirstName-Lastname"
+> Make sure your repo has the following naming convention: "WBDV-2017-PHP-FirstName-Lastname"
 
 30% - "Would I Hire You?"
 
@@ -44,7 +44,7 @@
 
 ### Documentation - 1 Mark
 
-1 - All files contain heading documentation identifying the author, date, course module and assignment. Functional comments are provided when appropriate.
+1 - All non-view files contain heading documentation identifying the author, date, course module and assignment. Functional comments are provided when appropriate.
 
 0.5 - Some files are missing the required documentation.
 
