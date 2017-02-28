@@ -13,3 +13,10 @@
 - Share an array of plain objects with the view and display it
 - Share an array of 'classy' objects with the view and display it
 - Share an array of 'classy' objects that have methods that return arrays of objects
+
+Extracting Partials
+
+- Create a second and third route
+- Create a 'nav' that allows navigation between the 3 pages
+- Extract the nav into its own partial
+- Create a `<head>`, `<header>` and `<footer>`, extract them to their own partials
