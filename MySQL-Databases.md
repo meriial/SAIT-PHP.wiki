@@ -31,12 +31,6 @@
 
 * write an SQL query that will count the number of rows in the users table
 
-## Hand-In Assignment Component
-
-* create a database and tables for users and your 'items', including auto-incrementing id columns
-* seed the database with some initial data, using phpmyadmin
-* when submitting the final assignment, include a .sql export of your database
-
 ## Further Learning
 
 SQL is a rich language that has many more capabilities than what we've looked at here. Consider researching the following on your own:
