@@ -1,6 +1,6 @@
 ### Concepts
 
-[MySQL Databases]
+Videos -> [[MySQL Databases]]
 
 - schemas
 - operations
