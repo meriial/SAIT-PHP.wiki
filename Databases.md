@@ -1,5 +1,7 @@
 ### Concepts
 
+[MySQL Databases]
+
 - schemas
 - operations
 - relationships: one-to-many, many-to-many
