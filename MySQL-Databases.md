@@ -16,6 +16,15 @@
 
 [PHPMyAdmin - Import/Export](https://www.youtube.com/watch?v=cJ5CeKwW78s&list=PL3P9698hXhI0oLUHml8A49WHGctwcB2dC)
 
+## Users
+
+To add an existing user to a new database using PHPMyAdmin, run the following SQL query:
+
+```
+GRANT ALL PRIVILEGES ON 'newDatabase'.* TO 'newUser'@'localhost';
+FLUSH PRIVILEGES;
+```
+
 ## Exercises
 
 * create a database
