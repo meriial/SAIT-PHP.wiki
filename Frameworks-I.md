@@ -3,6 +3,14 @@
 - routes
 - views
 
+> When cloning or pulling a Laravel project _that already exists_, you will need to run the following commands:
+> 
+> - `composer install`
+> - `cp .env.example .env`
+> - `php artisan key:generate`
+>
+> From the root of the _laravel_ project
+
 ### Exercises
 
 - Set up a Laravel app
