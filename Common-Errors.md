@@ -29,3 +29,17 @@ You are likely trying to search by or insert a column in your database that does
 ## View [...] not found
 
 Check in your `resources/views` folder to see if the view file exists.
+
+## Class `...` not found.
+
+This is likely an autoloading issue. You must ensure that the class exists at the given location. So if you see
+
+```
+Class 'App\Models\User' not found
+```
+
+that means that the autoloader is looking for the file in 'app/Models/User.php'. In the case of laravel, the user is located at 'app/User.php'. Therefore, the fix is to add/change your `use` instruction to read
+
+```
+use App\User;
+```
