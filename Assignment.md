@@ -13,3 +13,7 @@ When logged out...
 
 - I should be able to view a list of all content
 - I should not be able to 'like' a piece of content
+
+Setup...
+
+- I should be able to run `php artisan migrate:refresh` to set up a compatible databasa
