@@ -3,7 +3,7 @@
 
 When logged in...
 
-- I should be able to BREAD (browse, read, edit, add, delete) content for any number of different users
+- I should be able to read, and add content for any number of different users
 - I should be able to view a list of all content
 - I should be able to view the list of a single user's content
 - I should be able to 'like' any piece of content (only once)
