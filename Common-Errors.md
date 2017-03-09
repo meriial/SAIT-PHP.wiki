@@ -5,3 +5,19 @@ This is likely the result of a route not existing for the URL you are trying to 
 ## syntax error, unexpected `}` (or `;`, or `)`, or ...)
 
 You are likely missing a semi-colon, an opening or closing parenthesis `(` or `)`, an opening or closing brace `{` or `}` or an opening or closing quote `"` or `'`.
+
+## Undefined index ['...']
+
+This is occurring because you are trying to access the _index_ (or key) of an array, but that key does not exist. For example, if I have the code
+
+```
+$array = [
+  'bob' => 'is great'
+];
+
+echo $array['jane'];
+```
+
+I will get an undefined index because 'jane' is not a defined key for `$array`
+
+If your array is `$_POST`, the likely cause is that you do not have an `<input>` with the `name=` attribute set.
