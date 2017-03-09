@@ -2,6 +2,12 @@
 
 This is likely the result of a route not existing for the URL you are trying to visit. Check your routes, and check your URL, to ensure that the route exists for the URL you are trying to hit.
 
+## MethodNotAllowedHttpException
+
+This is likely happening because you are trying to hit (i.e. GET) a route that has only been defined as a POST (`Route::post('url...')`) route.
+
+Laravel's 'logout' route is an example of a route that must use POST, and *not* GET. 
+
 ## syntax error, unexpected `}` (or `;`, or `)`, or ...)
 
 You are likely missing a semi-colon, an opening or closing parenthesis `(` or `)`, an opening or closing brace `{` or `}` or an opening or closing quote `"` or `'`.
@@ -43,3 +49,4 @@ that means that the autoloader is looking for the file in 'app/Models/User.php'.
 ```
 use App\User;
 ```
+
