@@ -37,6 +37,19 @@ $thing->description = 'Bar'; // This is the field we need to add
 $thing->save();
 ```
 
+## Call to a member function `[...]` on null
+
+This is likely happening because you have chained some method calls like this:
+
+```
+$tweet->getUser()->name;
+```
+
+If `getUser()` returns `NULL`, then you will get this error. Why would `getUser()` return NULL? If the tweet has a `user_id` that points to a user record that doesn't exist (because you ran `php artisan migrate:refresh`), then `getUser()` will return NULL.
+
+To resolve, make sure that the user pointed to by tweet.user_id actually exists. If not, then delete the tweet.
+
+
 ## syntax error, unexpected `}` (or `;`, or `)`, or ...)
 
 You are likely missing a semi-colon, an opening or closing parenthesis `(` or `)`, an opening or closing brace `{` or `}` or an opening or closing quote `"` or `'`.
