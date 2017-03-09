@@ -24,4 +24,4 @@ If your array is `$_POST`, the likely cause is that you do not have an `<input>`
 
 ## Column not found. Unknown column '`table.column`'
 
-You are likely trying to search by or insert a column in your database that doesn't exist. Check the table and see if the column does in fact exist.
+You are likely trying to search by or insert a column in your database that doesn't exist. Check the table in phpmyadmin and see if the column does in fact exist.
