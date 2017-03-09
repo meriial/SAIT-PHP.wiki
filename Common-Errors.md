@@ -8,6 +8,35 @@ This is likely happening because you are trying to hit (i.e. GET) a route that h
 
 Laravel's 'logout' route is an example of a route that must use POST, and *not* GET. 
 
+## Field ... doesn't have a default value
+
+This is likely happening because you are trying to insert a record, but you're not providing enough data. For example, say you have a database 'things'. (You can check what your table structure is in phpmyadmin.)
+
+```
+THINGS
+------
+id
+name
+description
+```
+
+If you try to save a `Thing` like this...
+
+```
+$thing = new Thing();
+$thing->name = 'Foo';
+$thing->save();
+```
+
+You will get that error because you didn't provide a value for `description`. The solution would be to provide a default value like so...
+
+```
+$thing = new Thing();
+$thing->name = 'Foo';
+$thing->description = 'Bar'; // This is the field we need to add
+$thing->save();
+```
+
 ## syntax error, unexpected `}` (or `;`, or `)`, or ...)
 
 You are likely missing a semi-colon, an opening or closing parenthesis `(` or `)`, an opening or closing brace `{` or `}` or an opening or closing quote `"` or `'`.
