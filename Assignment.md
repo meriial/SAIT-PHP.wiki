@@ -4,10 +4,9 @@
 When logged in...
 
 - I should be able to read, and add content for any number of different users
+- Content must be validated using a 'required' validator, and at least one other validator
 - I should be able to view a list of all content
 - I should be able to view the list of a single user's content
-- I should be able to 'like' any piece of content (only once)
-- I should be able to see who else has 'liked' a piece of content
 
 When logged out...
 
@@ -16,4 +15,10 @@ When logged out...
 
 Setup...
 
-- I should be able to run `php artisan migrate:refresh` to set up a compatible databasa
+- I should be able to run `php artisan migrate:refresh` to set up a compatible database
+
+
+## Bonus Mark 
+
+- I should be able to 'like' and 'unlike' any piece of content by clicking on an appropriate icon
+- I should be able to see who else has 'liked' a piece of content
