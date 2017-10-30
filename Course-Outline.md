@@ -24,8 +24,7 @@ Remember, this is a **pre**-assessment and course outline. It is used to help de
 
 [[Functions]]
 
-- Create a class 'Creature' with a 'numLegs' property and a 'describe()' method that outputs "I have [numLegs] legs!";
-- Update your class to accept a value for 'numLegs' in the constructor. Instantiate several copies of your creature with different numbers of legs. Call 'describe()' on each instance.
+[[Objects]]
 
 > If you cannot complete this section, your next step will be to review the Codecademy Tutorial, starting with the [section on functions and objects](http://www.codecademy.com/courses/web-beginner-en-7I7Xm/0/1)
 
