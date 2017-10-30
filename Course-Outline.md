@@ -16,11 +16,7 @@ Remember, this is a **pre**-assessment and course outline. It is used to help de
 
 ### PHP Arrays
 
-- Make an array, print out its values with a foreach loop
-- Make an associative array, print out its keys and values with a foreach loop
-- Make an array, print out its values in the form "[value1], [value2], [value3]" using the join() function
-- Make an array, as a separate statement, append another element to it
-- Make an array, sort it
+[[Arrays]]
 
 > If you cannot complete this section, your next step will be to review the Codecademy Tutorial, starting with the [section on arrays](www.codecademy.com/courses/web-beginner-en-8a35h/0/1) and [associative arrays](http://www.codecademy.com/courses/web-beginner-en-QnQrd/0/1).
 
