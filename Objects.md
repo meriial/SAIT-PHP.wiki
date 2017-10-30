@@ -1,0 +1,2 @@
+- Create a class 'Creature' with a 'numLegs' property and a 'describe()' method that outputs "I have [numLegs] legs!";
+- Update your class to accept a value for 'numLegs' in the constructor. Instantiate several copies of your creature with different numbers of legs. Call 'describe()' on each instance.
