@@ -9,6 +9,7 @@ Remember, this is a **pre**-assessment and course outline. It is used to help de
 ### PHP Basics
 
 [[Basics]]
+
 [[Loops]]
 
 > If you cannot complete this section, your first step will be to review the [Codecademy Tutorial](http://www.codecademy.com/en/tracks/php)
