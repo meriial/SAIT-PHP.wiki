@@ -1,5 +1,3 @@
-## Basics
-
 - Place a PHP tag in HTML and print out "Hello World"
 - Assign a value to a variable, and then print out that variable
 - Concatenate (join) two strings
