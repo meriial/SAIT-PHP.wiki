@@ -8,6 +8,8 @@ Remember, this is a **pre**-assessment and course outline. It is used to help de
 
 ### PHP Basics
 
+[[Basics]]
+
 - Place a PHP tag in HTML and print out "Hello World"
 - Assign a value to a variable, and then print out that variable
 - Concatenate (join) two strings
