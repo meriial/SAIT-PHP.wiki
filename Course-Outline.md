@@ -10,13 +10,6 @@ Remember, this is a **pre**-assessment and course outline. It is used to help de
 
 [[Basics]]
 
-- Place a PHP tag in HTML and print out "Hello World"
-- Assign a value to a variable, and then print out that variable
-- Concatenate (join) two strings
-- Concatenate two variables
-- Add, subtract, multiply and divide a series of variables
-- Using an `if` statement, print out something different, based on the value of some variable
-
 > If you cannot complete this section, your first step will be to review the [Codecademy Tutorial](http://www.codecademy.com/en/tracks/php)
 
 ### PHP Arrays
