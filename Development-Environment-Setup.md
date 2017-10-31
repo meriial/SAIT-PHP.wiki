@@ -58,6 +58,6 @@ Start debugging!
 * Install composer
 * run `composer create-project --prefer-dist laravel/laravel [projectName]`
 * cd `[projectName]`
-* `php artisan serve`
-* `npm install`
-* `npm run watch`
+* `php artisan serve` (leave this running)
+* `npm install` (open a new terminal and navigate to the project root)
+* `npm run watch` (leave this running if you want to edit .scss)
