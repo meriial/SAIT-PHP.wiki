@@ -43,3 +43,7 @@ Remember, this is a **pre**-assessment and course outline. It is used to help de
 ### Assignment
 
 [[Assignment]]
+
+### In-Class Lectures
+
+The lectures that I am able to screencast are available at this YouTube playlist: https://www.youtube.com/playlist?list=PL3P9698hXhI2zPHTk0_NJHMPxRXAr_iyl
