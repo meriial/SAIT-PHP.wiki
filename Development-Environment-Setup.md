@@ -58,4 +58,6 @@ Start debugging!
 * Install composer
 * run `composer create-project --prefer-dist laravel/laravel [projectName]`
 * cd `[projectName]`
+* `php artisan serve`
 * `npm install`
+* `npm run watch`
