@@ -53,3 +53,9 @@ Open a terminal from SourceTree and run `vendor/phpunit/phpunit/phpunit`
 ### 1.2.5
 Start debugging!
 
+# Laravel
+
+* Install composer
+* run `composer create-project --prefer-dist laravel/laravel [projectName]`
+* cd `[projectName]`
+* `npm install`
