@@ -1,4 +1,4 @@
-> Make sure your repo has the following naming convention: "WBDV-2017-PHP-FirstName-Lastname"
+> Make sure your repo has the following naming convention: "WBDV-Fall-2017-PHP-FirstName-Lastname"
 
 30% - "Would I Hire You?"
 
