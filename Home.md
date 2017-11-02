@@ -8,6 +8,8 @@
 
 [[ Expectations ]]
 
+[[ Mid-Term Assignment ]]
+
 [[ Assignment]]
 
 [[ Common Errors ]]
