@@ -1,6 +1,8 @@
 > Due Monday November 6, 2017
 
 * create a Laravel web app
+* make sure that it is in a repo with thenaming convention: "WBDV-Fall-2017-PHP-FirstName-Lastname"
+
 * the web app should be styled
 * the web app must not be styled in the fashion of twitter
 * the web app should be styled in the fashion of a website that has a content feed such as
@@ -13,3 +15,5 @@
 * markup (HTML) should be organized into appropriately name view 'partials'
 * your site should display 4 pieces of unique content using a loop
 * all data should be passed from a controller into the view
+
+You will be building on this for your final assignment.
