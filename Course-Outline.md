@@ -50,3 +50,6 @@ The lectures that I am able to screencast are available at this YouTube playlist
 
 The repo for the 'basics' code can be found here:
 https://bitbucket.org/meriial/wbdv-php-2018a
+
+The repo for the Laravel code can be found here:
+https://bitbucket.org/meriial/sait-2018a-laravel
