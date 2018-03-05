@@ -60,6 +60,12 @@ and put the following in it:
 </VirtualHost>
 ```
 
+Then restart Apache
+
+```
+sudo service httpd restart
+```
+
 ## Install Composer
 
 ```
