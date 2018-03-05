@@ -49,7 +49,11 @@ git clone your-repo-url name-of-site
 
 ## Setup VirtualHost
 
-you are going to put your VirtualHost config in `/etc/httpd/conf.d/name-of-site-no-spaces.conf`
+you are going to create and edit your VirtualHost config with
+
+```
+sudo nano /etc/httpd/conf.d/name-of-site-no-spaces.conf
+```
 
 and put the following in it:
 
