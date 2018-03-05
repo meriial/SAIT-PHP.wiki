@@ -18,6 +18,13 @@ NOTE that when you install the basic packages (at Step 3), that you should insta
 sudo yum install -y httpd24 php71 mysql56-server php71-mysqlnd php71-mbstring
 ```
 
+If you have PHP 7.0 installed already, you will want to 'upgrade' to 7.1. To do this, run...
+
+```
+sudo yum install -y php71 php71-mysqlnd php71-mbstring
+sudo alternatives --set php /usr/bin/php-7.1
+```
+
 ## Install Git
 
 ```
