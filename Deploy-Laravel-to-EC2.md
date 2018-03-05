@@ -51,7 +51,7 @@ and put the following in it:
 <VirtualHost *:80>
     ServerAdmin webmaster@local.twitter
     DocumentRoot "/var/www/name-of-site/public"
-    ServerName local.twitter
+    ServerName site.domain
 
     <Directory "/var/www/name-of-site/public">
         Require all granted
@@ -61,6 +61,26 @@ and put the following in it:
 
 ## Install Composer
 
+```
+curl -sS https://getcomposer.org/installer | sudo php -- --install-dir=/usr/local/bin --filename=composer
+```
+
+Then in your project root (`/var/www/name-of-site`) run
+
+```
+composer install
+```
+
 ## Setup environment
 
+Create the .env file
+
+```
+cp .env.example .env
+```
+
 ## Generate Encryption Key
+
+```
+php artisan key:generate
+```
