@@ -8,6 +8,8 @@
 
 [[ Expectations ]]
 
+[[ Deploy Laravel to EC2 ]]
+
 [[ Mid-Term Assignment ]]
 
 [[ Assignment]]
