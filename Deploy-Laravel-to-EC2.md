@@ -55,6 +55,7 @@ and put the following in it:
 
     <Directory "/var/www/name-of-site/public">
         Require all granted
+        AllowOverride All
     </Directory>
 </VirtualHost>
 ```
