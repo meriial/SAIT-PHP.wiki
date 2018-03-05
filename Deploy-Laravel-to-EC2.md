@@ -1,14 +1,63 @@
 ## Launch EC2
 
+After setting up your EC2 instance, you will want to SSH into the box with
+
+```
+ssh -i /path/to/pem ec2-user@EC2_IP_ADDRESS
+```
+
 ## Setup basic LAMP stack
+
+Follow the instruction on this tutorial: 
+
+https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-LAMP.html
 
 ## Install Git
 
+```
+sudo yum install -y git
+```
+
 ## Setup Git-BitBucket permissions
+
+Set up an SSH key pair
+
+```
+ssh-keygen
+```
+
+except all the defaults by pressing [ENTER]
+
+```
+cat ~/.ssh/id_rsa.pub
+```
+
+copy the public key to your _repository_ Settings -> Access Keys
 
 ## Clone Repo
 
+```
+cd /var/www
+git clone your-repo-url name-of-site
+```
+
 ## Setup VirtualHost
+
+you are going to put your VirtualHost config in `/etc/httpd/conf.d/name-of-site-no-spaces.conf`
+
+and put the following in it:
+
+```
+<VirtualHost *:80>
+    ServerAdmin webmaster@local.twitter
+    DocumentRoot "/var/www/name-of-site/public"
+    ServerName local.twitter
+
+    <Directory "/var/www/name-of-site/public">
+        Require all granted
+    </Directory>
+</VirtualHost>
+```
 
 ## Install Composer
 
