@@ -12,6 +12,12 @@ Follow the instruction on this tutorial:
 
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-LAMP.html
 
+NOTE that when you install the basic packages (at Step 3), that you should install PHP 7.1 instead of PHP 7.0, like so...
+
+```
+sudo yum install -y httpd24 php71 mysql56-server php71-mysqlnd php71-mbstring
+```
+
 ## Install Git
 
 ```
