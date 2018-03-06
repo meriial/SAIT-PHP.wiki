@@ -48,6 +48,14 @@ php artisan migrate
 
 ## Seeding Data
 
+Add code to
+
+```
+databases/seeds/DatabaseSeeder.php
+```
+
+Then run...
+
 ```
 php artisan db:seed
 ```
