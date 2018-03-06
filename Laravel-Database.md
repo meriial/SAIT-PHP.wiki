@@ -46,6 +46,12 @@ Run a migration
 php artisan migrate
 ```
 
+To reset your database run
+
+```
+php artisan migrate:fresh
+```
+
 ## Make a Model
 
 ```
