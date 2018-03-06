@@ -46,6 +46,12 @@ Run a migration
 php artisan migrate
 ```
 
+## Make a Model
+
+```
+php artisan make:model Models\ModelName
+```
+
 ## Seeding Data
 
 Add code to
