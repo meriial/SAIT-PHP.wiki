@@ -45,3 +45,9 @@ Run a migration
 ```
 php artisan migrate
 ```
+
+## Seeding Data
+
+```
+php artisan db:seed
+```
