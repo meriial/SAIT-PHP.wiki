@@ -17,3 +17,5 @@
 [[ Common Errors ]]
 
 [[ Further Learning ]]
+
+[[ Exercises ]]
