@@ -21,3 +21,5 @@
 * Add code to `DatabaseSeeder` to generate `Todo`s
 
 * Display a list of `Todo`s on your site's home page
+
+* Once you have this working locally, get it working on your EC2 Virtual Host
