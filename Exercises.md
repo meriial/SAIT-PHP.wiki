@@ -6,7 +6,7 @@
 
 * Put your project in the repo, and sync it with the cloud
 
-* Install your repo on the EC2 in the appropriate place (in `/var/www/todo`)
+* Install your repo on your _existing_ EC2 in the appropriate place (in `/var/www/todo`)
 
 * Create a new VirtualHost on your server pointing the document root to the correct place
 
