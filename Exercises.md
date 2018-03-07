@@ -6,9 +6,18 @@
 
 * Put your project in the repo, and sync it with the cloud
 
-* Install your site on the EC2 in the appropriate place (in `/var/www/todo`)
+* Install your repo on the EC2 in the appropriate place (in `/var/www/todo`)
 
 * Create a new VirtualHost on your server pointing the document root to the correct place
 
 * Make sure you can see your new site, AND your existing sites either by adding domains or using `/etc/hosts`
 
+## Exercise 2
+
+* Create a migration and a model (using `php artisan ...`) for `Todo`s
+
+* Run the migration to create the `todos` table
+
+* Add code to `DatabaseSeeder` to generate `Todo`s
+
+* Display a list of `Todo`s on your site's home page
