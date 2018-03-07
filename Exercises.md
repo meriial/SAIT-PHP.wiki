@@ -1,4 +1,4 @@
-## Exercise 1
+## Exercise 1a
 
 * Create a new laravel project called `todo`
 
@@ -12,7 +12,7 @@
 
 * Make sure you can see your new site, AND your existing sites either by adding domains or using `/etc/hosts`
 
-## Exercise 2
+## Exercise 1b
 
 * Create a migration and a model (using `php artisan ...`) for `Todo`s
 
