@@ -16,6 +16,8 @@
 
 * Create a migration and a model (using `php artisan ...`) for `Todo`s
 
+* Create a database `todo` in MySQL and connect your app to it (in the `.env`)
+
 * Run the migration to create the `todos` table
 
 * Add code to `DatabaseSeeder` to generate `Todo`s
@@ -23,3 +25,5 @@
 * Display a list of `Todo`s on your site's home page
 
 * Once you have this working locally, get it working on your EC2 Virtual Host
+
+> You will need to set up MySQL on your EC2. You can do this by running `sudo service mysqld start`. Then you'll need to create the database before you can run migrations. If you get to this point, talk to Cameron
