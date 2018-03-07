@@ -26,4 +26,17 @@
 
 * Once you have this working locally, get it working on your EC2 Virtual Host
 
-> You will need to set up MySQL on your EC2. You can do this by running `sudo service mysqld start`. Then you'll need to create the database before you can run migrations. If you get to this point, talk to Cameron
+> You will need to set up MySQL on your EC2. You can do this by running... 
+
+```
+sudo service mysqld start
+mysql -uroot -p
+```
+
+Now you will be in the MySQL command line. Here you enter...
+
+```
+create database todo;
+exit;
+```
+
