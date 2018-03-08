@@ -25,6 +25,18 @@ sudo yum install -y php71 php71-mysqlnd php71-mbstring
 sudo alternatives --set php /usr/bin/php-7.1
 ```
 
+### Permissions
+
+To have the correct permissions, you need to run the following 5 commands:
+
+```
+sudo usermod -a -G apache ec2-user
+sudo chown -R ec2-user:apache /var/www
+sudo chmod 2775 /var/www
+find /var/www -type d -exec sudo chmod 2775 {} \;
+find /var/www -type f -exec sudo chmod 0664 {} \;
+```
+
 ## Install Git
 
 ```
