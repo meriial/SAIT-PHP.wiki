@@ -40,3 +40,10 @@ create database todo;
 exit;
 ```
 
+## Exercise 2a
+
+* Create `Contact` migration, model, and hook it up to your `/contact` route and form.
+
+* Create a `/tweet` route (similar to contacts, so both GET and POST routes) that presents a form, saves tweets, assigning them to a random user, and redirects to your home page on success. Make a button/link on your home page for 'Create Tweet'.
+
+
