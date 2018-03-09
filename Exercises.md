@@ -48,5 +48,5 @@ exit;
 
 ## Exercise 2b
 
-* Add a 'mini form' to your tweet list that allows a user to add comments to a tweet.
+* Add a 'mini form' to _each tweet_ in your tweet list that allows a user to add comments to a tweet.
 
