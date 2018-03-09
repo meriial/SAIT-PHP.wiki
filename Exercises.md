@@ -46,4 +46,7 @@ exit;
 
 * Create a `/tweet` route (similar to contacts, so both GET and POST routes) that presents a form, saves tweets, assigning them to a random user, and redirects to your home page on success. Make a button/link on your home page for 'Create Tweet'.
 
+## Exercise 2b
+
+* Add a 'mini form' to your tweet list that allows a user to add comments to a tweet.
 
