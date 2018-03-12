@@ -50,3 +50,17 @@ exit;
 
 * Add a 'mini form' to _each tweet_ in your tweet list that allows a user to add comments to a tweet.
 
+## Exercise 3a
+
+* `php artisan make:auth`
+
+* try `/register`
+
+* if not successful, add fields to `views/auth/register.blade.php` and `app/Http/Controllers/Auth/RegisterController.php`
+
+* update the auth views to use your layout, not Laravel's boilerplate
+
+* change the redirect after login to `/`
+
+* add the 'special' logout 'link'.
+
