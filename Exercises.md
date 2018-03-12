@@ -56,7 +56,9 @@ exit;
 
 * try `/register`
 
-* if not successful, add fields to `views/auth/register.blade.php` and `app/Http/Controllers/Auth/RegisterController.php`
+* if not successful, add fields to `views/auth/register.blade.php` and `app/Http/Controllers/Auth/RegisterController.php`. 
+
+* Also, remember to update the `fillable` property on `App\User` if you added additional fields.
 
 * update the auth views to use your layout, not Laravel's boilerplate
 
