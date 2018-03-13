@@ -1,12 +1,13 @@
 > Make sure your repo has the following naming convention: "WBDV-Fall-2017-PHP-FirstName-Lastname" (you should rename your first assignment repo)
 
+> Make sure you have a journal file `journal.txt` with at least 4 entries. (A great idea for a journal entry is to watch a video or listen to a podcast about programming and reflect on it.)
+
 - create a laravel app
 - I should be able to log in and out using Laravel's built-in auth
 - it should be deployed on an EC2 with a virtual host. 
 
 > If you do not have your own domain, let me know what entry I should put in my `/etc/hosts` file.
 
-e.g.
 
 ```
 file: /etc/hosts
