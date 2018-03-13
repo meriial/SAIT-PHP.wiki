@@ -1,6 +1,6 @@
 ## Repository
 
-> Make sure your repo has the following naming convention: "WBDV-Fall-2017-PHP-FirstName-Lastname" (you should rename your first assignment repo)
+> Make sure your repo has the following naming convention: "WBDV-Winter-2018-PHP-FirstName-Lastname" (you should rename your first assignment repo)
 
 ## Journal
 
