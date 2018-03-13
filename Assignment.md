@@ -7,11 +7,14 @@ When logged in...
 - Content must be validated using a 'required' validator, and at least one other validator
 - I should be able to view a list of all content
 - I should be able to view the list of a single user's content
+- I should be able to add a comment to any piece of 'core' content
+- I should be able to 'like' and 'unlike' any piece of content by clicking on an appropriate icon
 
 When logged out...
 
 - I should be able to view a list of all content
-- I should not be able to 'like' a piece of content
+- I should not be able to create content, comments, or like content
+
 
 Setup...
 
@@ -20,5 +23,4 @@ Setup...
 
 ## Bonus Mark 
 
-- I should be able to 'like' and 'unlike' any piece of content by clicking on an appropriate icon
-- I should be able to see who else has 'liked' a piece of content
+- I should be able to like content using AJAX to avoid a full page reload
