@@ -1,3 +1,5 @@
+> Make sure your repo has the following naming convention: "WBDV-Fall-2017-PHP-FirstName-Lastname" (you should rename your first assignment repo)
+
 - create a laravel app
 - I should be able to log in and out using Laravel's built-in auth
 - it should be deployed on an EC2 with a virtual host. 
