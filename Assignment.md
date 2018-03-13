@@ -1,6 +1,12 @@
+## Repository
+
 > Make sure your repo has the following naming convention: "WBDV-Fall-2017-PHP-FirstName-Lastname" (you should rename your first assignment repo)
 
+## Journal
+
 > Make sure you have a journal file `journal.txt` with at least 4 entries. (A great idea for a journal entry is to watch a video or listen to a podcast about programming and reflect on it.)
+
+## Requirements
 
 - create a laravel app
 - I should be able to log in and out using Laravel's built-in auth
