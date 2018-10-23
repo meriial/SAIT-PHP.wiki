@@ -48,10 +48,10 @@ Remember, this is a **pre**-assessment and course outline. It is used to help de
 
 ### In-Class Lectures
 
-The lectures that I am able to screencast are available at this YouTube playlist: https://www.youtube.com/playlist?list=PL3P9698hXhI20KRiEPkJxd5Wzy9e607Rb
+The lectures that I am able to screencast are available at this YouTube playlist: https://www.youtube.com/playlist?list=PL3P9698hXhI1OV-EbNk1q7EKTPaa01KRK
 
 The repo for the 'basics' code can be found here:
-https://bitbucket.org/meriial/wbdv-php-2018a
+https://bitbucket.org/meriial/wbdv-php-2018-fall
 
 The repo for the Laravel code can be found here:
-https://bitbucket.org/meriial/sait-2018a-laravel
+https://bitbucket.org/meriial/???
