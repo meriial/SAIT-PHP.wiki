@@ -1,7 +1,7 @@
 > Due Tuesday October 30, 2018 @ 23:59
 
 * create a Laravel web app
-* make sure that it is in a repo with the naming convention: "WBDV-Fall-2017-PHP-FirstName-Lastname"
+* make sure that it is in a repo with the naming convention: "WBDV-Fall-2018-PHP-FirstName-Lastname"
 
 * the web app should be styled
 * the web app must not be styled in the fashion of twitter
