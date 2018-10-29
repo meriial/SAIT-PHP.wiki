@@ -16,5 +16,8 @@
 * you should use a blade layout file to hold your <html>boilerplate</html>
 * your site should display 4 pieces of unique content using a loop
 * all data should be passed from a controller into the view
+* your code should be properly indented
+* your files should have meaningful names
+* there should be NO references anywhere to Tweets, Twitter, etc.
 
 You will be building on this for your final assignment.
