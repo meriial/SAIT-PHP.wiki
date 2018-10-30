@@ -44,7 +44,7 @@
 
 ### Documentation - 1 Mark
 
-1 - All non-view files contain heading documentation identifying the author, date, course module and assignment. Functional comments are provided when appropriate.
+1 - All of _your_ non-view files (Controllers, Models, Routes) contain heading documentation identifying the author and date. Functional comments should be provided when appropriate (i.e. when the function name does not adequately describe what's happening.)
 
 0.5 - Some files are missing the required documentation.
 
