@@ -12,17 +12,17 @@ Follow the instruction on this tutorial:
 
 https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/install-LAMP.html
 
-NOTE that when you install the basic packages (at Step 3), that you should install PHP 7.1 instead of PHP 7.0, and you should additionally install the `mbstring` extension like so...
+NOTE that when you install the basic packages (at Step 3), that you should install PHP 7.2 instead of PHP 7.0, and you should additionally install the `mbstring` extension like so...
 
 ```
-sudo yum install -y httpd24 php71 mysql56-server php71-mysqlnd php71-mbstring
+sudo yum install -y httpd24 php72 mysql56-server php72-mysqlnd php72-mbstring
 ```
 
-If you have PHP 7.0 installed already, you will want to 'upgrade' to 7.1. To do this, run...
+If you have PHP 7.0 (or 7.1) installed already, you will want to 'upgrade' to 7.2. To do this, run...
 
 ```
-sudo yum install -y php71 php71-mysqlnd php71-mbstring
-sudo alternatives --set php /usr/bin/php-7.1
+sudo yum install -y php72 php72-mysqlnd php72-mbstring
+sudo alternatives --set php /usr/bin/php-7.2
 ```
 
 ### Permissions
@@ -107,6 +107,12 @@ Then in your project root (`/var/www/name-of-site`) run
 composer install
 ```
 
+A common error here is that you missed installing php72-mbstring. You can install it with
+
+```
+sudo yum install -y php72-mbstring
+```
+
 ## Setup environment
 
 Create the .env file
@@ -150,5 +156,5 @@ mysql -u your-user-name -p
 once in to mysql
 
 ```
-mysql> create database database-name;
+mysql> create database your-database-name;
 ```
