@@ -115,6 +115,8 @@ Create the .env file
 cp .env.example .env
 ```
 
+Make sure to update your `.env` database keys.
+
 ## Generate Encryption Key
 
 ```
