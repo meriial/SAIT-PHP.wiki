@@ -132,3 +132,23 @@ sudo chmod -R 777 httpd
 cd httpd
 tail -f error_log
 ```
+
+## Create Your Database
+
+make sure mysql is running. if not, run
+
+```
+sudo service mysqld start
+```
+
+log into your db server
+
+```
+mysql -u your-user-name -p
+```
+
+once in to mysql
+
+```
+mysql> create database database-name;
+```
