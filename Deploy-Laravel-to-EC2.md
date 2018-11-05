@@ -120,3 +120,13 @@ cp .env.example .env
 ```
 php artisan key:generate
 ```
+
+## Troubleshoot with Apache logs
+
+If you are getting 500 errors, you _might_ be able to get a clue by looking at the apache error logs.
+```
+cd /var/log
+sudo chmod -R 777 httpd
+cd httpd
+tail -f error_log
+```
